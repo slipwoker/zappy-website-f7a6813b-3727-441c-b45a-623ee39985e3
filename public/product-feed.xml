@@ -4,7 +4,7 @@
     <title>Street Stock</title>
     <link>https://streetstock.co.il</link>
     <description>Product feed for Street Stock</description>
-    <lastBuildDate>Fri, 27 Nov 2026 08:44:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:40:20 GMT</lastBuildDate>
     <item>
       <g:id>4b0626a1-8f84-4311-8c5c-4b2971b79ca9</g:id>
       <g:title>סט 6 סירי יציקה סדרת MORO צבע שחור</g:title>
@@ -8034,6 +8034,22 @@ ID890</g:title>
       <g:product_type>דיספנסרים</g:product_type>
     </item>
     <item>
+      <g:id>6ec300a4-a367-4c32-b2a8-2353f4554d08</g:id>
+      <g:title>סט פח + מברשת אסלה דגם LUNARIA צבע נירוסטה</g:title>
+      <g:description>סט פח + מברשת אסלה דגם LUNARIA צבע נירוסטה</g:description>
+      <g:link>https://streetstock.co.il/product/st-pch-mbrsht-aslh-dgm-lunaria-tsba-nyrvsth-djcls5</g:link>
+      <g:image_link>https://streetstock.co.il/assets/product-1787560105873-ctwps.webp</g:image_link>
+      <g:additional_image_link>https://streetstock.co.il/assets/product-1784097987642-kotap.webp</g:additional_image_link>
+      <g:additional_image_link>https://streetstock.co.il/assets/product-1784528257343-stwlet.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.90 ILS</g:price>
+      <g:sale_price>79.92 ILS</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>Street Stock</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>פחי אמבטיה</g:product_type>
+    </item>
+    <item>
       <g:id>6b2f6ffa-b102-46d6-80c1-23ea3d75c737</g:id>
       <g:title>מחבת יציקת אלומיניום 28 ס&quot;מ צבע אפור LUSSO</g:title>
       <g:description>מחבת יציקת אלומיניום 28 ס&quot;מ צבע אפור LUSSO</g:description>
@@ -8742,20 +8758,6 @@ ID890</g:title>
       <g:availability>in_stock</g:availability>
       <g:price>124.90 ILS</g:price>
       <g:sale_price>99.92 ILS</g:sale_price>
-      <g:condition>new</g:condition>
-      <g:brand>Street Stock</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>ארגוניות אקריל</g:product_type>
-    </item>
-    <item>
-      <g:id>79b6238f-75d3-46e2-9945-6d84db32773e</g:id>
-      <g:title>סט 3 ארגוניות מגירה דגם &quot;CARMEL&quot; מידה XL</g:title>
-      <g:description>ארגונית מגירה אקרילית איכותית. לסידור ארגון ועיצוב. מתאימה למקרר , ארונות , מתחת לכיור , חדרי אמבט ועוד.</g:description>
-      <g:link>https://streetstock.co.il/product/st-3-argvnyvt-mgyrh-dgm-carmel-mydh-xl-a7z8sc</g:link>
-      <g:image_link>https://streetstock.co.il/assets/product-1781614240109-z02djb.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>149.90 ILS</g:price>
-      <g:sale_price>119.92 ILS</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Street Stock</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -11773,6 +11775,23 @@ ID890</g:title>
       <g:brand>Street Stock</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>סירים ומחבתות</g:product_type>
+    </item>
+    <item>
+      <g:id>1b215d23-1302-48fc-881c-5b7f7a95dff6</g:id>
+      <g:title>סט פח + מברשת אסלה דגם LUNARIA
+ צבע לבן</g:title>
+      <g:description>פחי שירותים, פחי אמבטיה</g:description>
+      <g:link>https://streetstock.co.il/product/st-pch-mbrsht-aslh-dgm-lunaria-tsba-lbn-3kawah</g:link>
+      <g:image_link>https://streetstock.co.il/assets/product-1787560128503-7rv8mc.webp</g:image_link>
+      <g:additional_image_link>https://streetstock.co.il/assets/product-1781504519609-aim2pk.webp</g:additional_image_link>
+      <g:additional_image_link>https://streetstock.co.il/assets/product-1784528281852-fqrh3q.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.90 ILS</g:price>
+      <g:sale_price>79.92 ILS</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>Street Stock</g:brand>
+      <g:mpn>7.29012E+12</g:mpn>
+      <g:product_type>פחי שירותים</g:product_type>
     </item>
     <item>
       <g:id>0f093b8c-eab2-49fe-a7ec-59c844deecc3</g:id>

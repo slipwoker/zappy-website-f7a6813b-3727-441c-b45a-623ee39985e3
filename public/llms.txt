@@ -68,7 +68,7 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 836** (showing first 200; full catalog at https://streetstock.co.il/products.json)
+**Total active products: 837** (showing first 200; full catalog at https://streetstock.co.il/products.json)
 
 ### סט 6 סירי יציקה סדרת MORO צבע שחור
 https://streetstock.co.il/product/st-6-syry-ytsykh-sdrt-moro-tsba-shchvr-tqculn
