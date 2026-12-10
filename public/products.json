@@ -1,10 +1,459 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-02T07:40:20.706Z",
+  "generated_at": "2026-12-10T13:33:32.325Z",
   "base_url": "https://streetstock.co.il",
   "currency": "ILS",
-  "count": 837,
+  "count": 830,
   "products": [
+    {
+      "id": "26937380-d6c9-4fa8-9ce1-cc78fa0c6493",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-mrysh-homestyle-edupr3",
+      "name": "סט מצעים כותנה פרקל דגם מריסה HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909102977-nd7kp.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-mrysh-homestyle-edupr3",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:23.725Z"
+    },
+    {
+      "id": "2df6bc4c-0532-4d37-b5a2-ae154d19dc26",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-amrld-homestyle-ubad00",
+      "name": "סט מצעים כותנה פרקל דגם אמרלד HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909170278-bg3gs.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amrld-homestyle-ubad00",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:24.057Z"
+    },
+    {
+      "id": "0873271d-07f3-4191-a6c7-a50ec34370f5",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-vlntynh-lbnbz-homestyle-n4irz4",
+      "name": "סט מצעים כותנה פרקל דגם ולנטינה לבן+בז' HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית 1.8:\nסדין: 180×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909201293-ww40ws.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-vlntynh-lbnbz-homestyle-n4irz4",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:23.614Z"
+    },
+    {
+      "id": "8e4a5202-024b-43a9-9a33-f20f0faaa806",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-to9gef",
+      "name": "סט מצעים כותנה פרקל דגם קורולוניה HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nציפה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909019878-z9o573.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-to9gef",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:24.277Z"
+    },
+    {
+      "id": "2bda0264-c225-4283-9b02-e14238871ead",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-mrysvl-homestyle-eghtbb",
+      "name": "סט מצעים כותנה פרקל דגם מריסול HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nציפה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909247739-rnxb9u.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-mrysvl-homestyle-eghtbb",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:23.949Z"
+    },
+    {
+      "id": "6421630a-a875-4334-be07-b895bee6a489",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-vlntynh-lbn-homestyle-timhxn",
+      "name": "סט מצעים כותנה פרקל דגם ולנטינה לבן HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nציפה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909270893-phk3ebl.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-vlntynh-lbn-homestyle-timhxn",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:24.170Z"
+    },
+    {
+      "id": "2b77f6f3-b856-4225-b6ba-55c70b08e091",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-ayylh-homestyle-epqbap",
+      "name": "סט מצעים כותנה פרקל דגם איילה HOMESTYLE",
+      "name_translations": {},
+      "description": "",
+      "short_description": "סט מצעים 100% כותנה פרקל מבית HOMESTYLE\n\nסט מצעים איכותי, רך ונעים למגע, המעניק תחושת רעננות ונוחות לשינה מפנקת. הסט כולל סדין, ציפה לשמיכה וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nציפה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nציפה: 200×200 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nשילוב מושלם של איכות, נוחות וסטייל לחדר השינה.\n",
+      "sku": null,
+      "brand": null,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796909293516-bn41v8.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-ayylh-homestyle-epqbap",
+      "categories": [
+        "סט מצעים כותנה",
+        "סט מצעים 100% כותנה"
+      ],
+      "updated_at": "2026-12-10T13:32:23.837Z"
+    },
+    {
+      "id": "639a8692-9a11-4298-a7bf-4021f5635316",
+      "slug": "markt-chvrp-baly-chvm-wm83ls",
+      "name": "מערכת חורף באלי חום",
+      "name_translations": {},
+      "description": "<p>מערכת מצעים חורפית פלנל עם שמיכה מפנקת מערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות. קיים ב-4 מידות : יחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳). מיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳). זוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). קינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). הבחירה המושלמת לחורף חמים ומפנק!</p>",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907600154-qfy63.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-chvm-wm83ls",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.700Z"
+    },
+    {
+      "id": "9a49d716-05d7-4408-bbbb-47d30ac47985",
+      "slug": "markt-chvrp-baly-shchvr-km4er0",
+      "name": "מערכת חורף באלי שחור",
+      "name_translations": {},
+      "description": "<p>מערכת מצעים חורפית פלנל עם שמיכה מפנקת מערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות. קיים ב-4 מידות : יחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳). מיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳). זוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). קינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). הבחירה המושלמת לחורף חמים ומפנק!</p>",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907684495-sxv3qj.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-shchvr-km4er0",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.955Z"
+    },
+    {
+      "id": "5c45a34e-89c7-4dc9-a53c-4d662d2db5a7",
+      "slug": "markt-chvrp-shlg-shmnt-kaqsgs",
+      "name": "מערכת חורף שלג שמנת",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה ממולאת\n\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, המעניקה תחושת חמימות ונוחות מושלמת בלילות החורף הקרים. הסט כולל שמיכה ממולאת ומחממת, סדין וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nשמיכה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nהבחירה המושלמת לחורף חמים, נעים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796908027856-lc9zp8.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-shlg-shmnt-kaqsgs",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.599Z"
+    },
+    {
+      "id": "580cac5e-7637-4078-80b3-8cc19569e17e",
+      "slug": "markt-chvrp-shlg-apvr-zle1jk",
+      "name": "מערכת חורף שלג אפור",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה ממולאת\n\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, המעניקה תחושת חמימות ונוחות מושלמת בלילות החורף הקרים. הסט כולל שמיכה ממולאת ומחממת, סדין וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nשמיכה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nהבחירה המושלמת לחורף חמים, נעים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796908076512-jwwna6.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-shlg-apvr-zle1jk",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.496Z"
+    },
+    {
+      "id": "4fece253-044a-431f-80f5-29d736478e9d",
+      "slug": "markt-chvrp-baly-apvr-vj3huu",
+      "name": "מערכת חורף באלי אפור",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907854284-iczfgi.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-apvr-vj3huu",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.171Z"
+    },
+    {
+      "id": "d498c734-650a-4d62-b40c-bf5506be94cb",
+      "slug": "markt-chvrp-baly-lbn-4k8kee",
+      "name": "מערכת חורף באלי לבן",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907879948-hls1ri.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-lbn-4k8kee",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:11.057Z"
+    },
+    {
+      "id": "5337d573-0c55-4489-b85d-9f906d709691",
+      "slug": "markt-chvrp-shlg-mvkh-th4941",
+      "name": "מערכת חורף שלג מוקה",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה ממולאת\n\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, המעניקה תחושת חמימות ונוחות מושלמת בלילות החורף הקרים. הסט כולל שמיכה ממולאת ומחממת, סדין וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nשמיכה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nהבחירה המושלמת לחורף חמים, נעים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796908128659-tytf1.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-shlg-mvkh-th4941",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.394Z"
+    },
+    {
+      "id": "502f86cd-b885-4bb8-9e5a-5ce5a230eccf",
+      "slug": "markt-chvrp-shlg-lbn-3alyh3",
+      "name": "מערכת חורף שלג לבן",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה ממולאת\n\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, המעניקה תחושת חמימות ונוחות מושלמת בלילות החורף הקרים. הסט כולל שמיכה ממולאת ומחממת, סדין וציפיות לכריות.\n\nקיים ב-3 מידות:\n\nמיטת יחיד:\nסדין: 90×200 ס״מ\nשמיכה: 150×200 ס״מ\nציפית: 50×70 ס״מ (יחידה אחת)\n\nמיטה זוגית:\nסדין: 160×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nמיטה זוגית קינג סייז:\nסדין: 180×200 ס״מ\nשמיכה: 200×220 ס״מ\nציפיות: 50×70 ס״מ (2 יחידות)\n\nהבחירה המושלמת לחורף חמים, נעים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796908173502-hwxset.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-shlg-lbn-3alyh3",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.291Z"
+    },
+    {
+      "id": "69d94d51-3575-4b12-b726-fa89538f2ed3",
+      "slug": "markt-chvrp-baly-shmnt-ucps3g",
+      "name": "מערכת חורף באלי שמנת",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907901332-212rp.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-shmnt-ucps3g",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.853Z"
+    },
+    {
+      "id": "38cc99b1-1f15-4e16-934e-637d6385b7e3",
+      "slug": "markt-chvrp-baly-mvkh-kzcdvc",
+      "name": "מערכת חורף באלי מוקה",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "sku": null,
+      "brand": null,
+      "price": 189.9,
+      "base_price": 399.9,
+      "sale_price": 189.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1796907927200-yc2rbf.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/markt-chvrp-baly-mvkh-kzcdvc",
+      "categories": [
+        "מערכות חורף/שמיכות",
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T13:30:10.068Z"
+    },
+    {
+      "id": "426eb76f-a834-4540-aed9-67c6ca6c8491",
+      "slug": "shmykt-pvk-dgm-dvbay-zvgy-kwhn3q",
+      "name": "שמיכת פוך דגם דובאי זוגי",
+      "name_translations": {},
+      "description": "",
+      "short_description": "**שמיכת פוך יוקרתית דגם DUBAI – דובאי**\n\nשמיכת פוך מפנקת, רכה ונעימה במיוחד, המעניקה תחושת חמימות ונוחות לאורך כל הלילה.\n\n• בד חיצוני עשוי כותנה נעימה למגע.\n• מילוי איכותי, רך ומפנק.\n• בידוד תרמי לשמירה על חום הגוף.\n• תפירה איכותית לפיזור אחיד של המילוי.\n• אידיאלית ללילות החורף הקרים.\n\nחוויית שינה מפנקת באווירה של מלון יוקרה.",
+      "sku": null,
+      "brand": null,
+      "price": 249.9,
+      "base_price": 499.9,
+      "sale_price": 249.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1782029504294-l96mlj.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/shmykt-pvk-dgm-dvbay-zvgy-kwhn3q",
+      "categories": [
+        "שמיכות חורף"
+      ],
+      "updated_at": "2026-12-10T12:41:07.221Z"
+    },
     {
       "id": "4b0626a1-8f84-4311-8c5c-4b2971b79ca9",
       "slug": "st-6-syry-ytsykh-sdrt-moro-tsba-shchvr-tqculn",
@@ -1852,246 +2301,6 @@
       "updated_at": "2026-11-13T06:15:35.321Z"
     },
     {
-      "id": "5e3d3fa9-9c22-4de9-81ef-c191a374f948",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-apvr-bhyr-aano5o",
-      "name": "שמיכת חורף ממולאת נובה זוגי\n 220X200 ס\"מ אפור בהיר",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1791807715795-oi2ww3.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-apvr-bhyr-aano5o",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.579Z"
-    },
-    {
-      "id": "67dd869b-b084-41e3-a7ed-ebfd0f0731a2",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-apvr-khh-3vgnik",
-      "name": "שמיכת חורף ממולאת נובה זוגי\n 220X200 ס\"מ אפור כהה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1791807822201-bn94s.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-apvr-khh-3vgnik",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.580Z"
-    },
-    {
-      "id": "38e51579-14a4-4455-9938-67c193e042e8",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-tvrkyz-u4auxr",
-      "name": "שמיכת חורף ממולאת נובה זוגי\n 220X200 ס\"מ טורקיז",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1791807847208-89s0r9.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-tvrkyz-u4auxr",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.757Z"
-    },
-    {
-      "id": "c57d3a8f-cd39-4dff-a03e-4fcaf92be735",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-mvkh-sbkl12",
-      "name": "שמיכת חורף ממולאת נובה זוגי\n 220X200 ס\"מ מוקה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1791807990046-1pidr.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-mvkh-sbkl12",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.566Z"
-    },
-    {
-      "id": "9e4ba30e-9916-4a35-a1f8-4642c9887567",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-shmnt-bmn0js",
-      "name": "שמיכת חורף ממולאת נובה זוגי\n 220X200 ס\"מ שמנת",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124105810-7fjiiu.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-zvgy-220x200-sm-shmnt-bmn0js",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.580Z"
-    },
-    {
-      "id": "dcd6ea5e-320f-488a-bda5-8018af2d6f52",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-apvr-khh-ofb37y",
-      "name": "שמיכת חורף ממולאת נובה יחיד\n 150X200 ס\"מ אפור כהה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124151299-jznj78.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-apvr-khh-ofb37y",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.729Z"
-    },
-    {
-      "id": "7b86a147-ec3e-438b-b92f-c529db75078c",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-tvrkyz-wwijdd",
-      "name": "שמיכת חורף ממולאת נובה יחיד\n 150X200 ס\"מ טורקיז",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124195788-1uugzh.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-tvrkyz-wwijdd",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.661Z"
-    },
-    {
-      "id": "91ae9938-17d3-4fc0-955d-ba94f3c2dd95",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-apvr-bhyr-49q0vq",
-      "name": "שמיכת חורף ממולאת נובה יחיד\n 150X200 ס\"מ אפור בהיר",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124170709-svh5r.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-apvr-bhyr-49q0vq",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.580Z"
-    },
-    {
-      "id": "f5c298cd-9d5d-472b-87f8-6d896e617fa3",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-shmnt-ddv8ao",
-      "name": "שמיכת חורף ממולאת נובה יחיד\n 150X200 ס\"מ שמנת",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124225129-e7z5eh.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-shmnt-ddv8ao",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.725Z"
-    },
-    {
-      "id": "29daf4e6-df3c-4af9-8511-311b9e7a5994",
-      "slug": "shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-mvkh-wktx26",
-      "name": "שמיכת חורף ממולאת נובה יחיד\n 150X200 ס\"מ מוקה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124259137-artmsb.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-nvbh-ychyd-150x200-sm-mvkh-wktx26",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:36.783Z"
-    },
-    {
       "id": "b769b3b6-db0f-4963-b0ba-1f1087236126",
       "slug": "shmykt-chvrp-mmvlat-lvsy-zvgy220x200-sm-tsba-apvr-h8tbix",
       "name": "שמיכת חורף ממולאת לוסי זוגי220X200 ס\"מ צבע אפור ",
@@ -2113,9 +2322,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-zvgy220x200-sm-tsba-apvr-h8tbix",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:50:23.795Z"
+      "updated_at": "2026-12-10T13:29:39.631Z"
     },
     {
       "id": "9dbdaf35-144a-4fd7-af62-3bd818b1328f",
@@ -2139,9 +2349,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-zvgy-220x200-sm-tsba-lbn-hztmj1",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:51:18.275Z"
+      "updated_at": "2026-12-10T13:29:39.398Z"
     },
     {
       "id": "10a1426f-ee87-4378-a21f-49181953e9e7",
@@ -2165,9 +2376,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-zvgy220x200-sm-tsba-shrh-7khak3",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:53:45.093Z"
+      "updated_at": "2026-12-10T13:29:38.656Z"
     },
     {
       "id": "945dd682-e18d-4868-ab4a-aa902e1a0e54",
@@ -2191,9 +2403,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-ychyd150x200-sm-tsba-apvr-2xwbl8",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:50:50.206Z"
+      "updated_at": "2026-12-10T13:29:39.165Z"
     },
     {
       "id": "e9a2be6a-0e52-43ea-8efd-07f7b51a8b7c",
@@ -2217,9 +2430,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-zvgy-220x200-sm-tsba-shchvr-zx2hje",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:54:44.441Z"
+      "updated_at": "2026-12-10T13:29:39.749Z"
     },
     {
       "id": "3d8e0aba-16d3-4ca0-8e96-3eb4ac852d18",
@@ -2243,9 +2457,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-zvgy-220x200-sm-tsba-kchvl-sqf7v7",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:56:40.517Z"
+      "updated_at": "2026-12-10T13:29:38.895Z"
     },
     {
       "id": "961ef85c-c391-430f-b942-9f00204907b6",
@@ -2269,33 +2484,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-ychyd-150x200-sm-tsba-lbn-fn6l4o",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:54:04.590Z"
-    },
-    {
-      "id": "11a3d48f-754f-411a-84bf-ba408a5340ec",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-zvgy-20x200-sm-lbntvrkyz-rs2kqh",
-      "name": "שמיכת חורף ממולאת לונה זוגי\n 20X200 ס\"מ לבן+טורקיז",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124933573-t6b5vi.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-zvgy-20x200-sm-lbntvrkyz-rs2kqh",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:38.265Z"
+      "updated_at": "2026-12-10T13:29:39.282Z"
     },
     {
       "id": "38188de2-ddd7-4e45-a9cc-7aeb6d09f734",
@@ -2319,9 +2511,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-ychyd-150x200-sm-tsba-shchvr-qppv9l",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:55:08.346Z"
+      "updated_at": "2026-12-10T13:29:38.777Z"
     },
     {
       "id": "7f62eb52-6062-4d90-b86d-1f62f85b1836",
@@ -2345,9 +2538,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-ychyd150x200-sm-tsba-shrh-m4wbzm",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:56:21.570Z"
+      "updated_at": "2026-12-10T13:29:39.047Z"
     },
     {
       "id": "b6f09831-c892-45ea-a80e-70ab8eb0c46e",
@@ -2369,221 +2563,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvsy-ychyd-150x200-sm-tsba-kchvl-fztxep",
       "categories": [
-        "שמיכות חורף"
+        "שמיכות חורף",
+        "מערכות חורף/שמיכות"
       ],
-      "updated_at": "2026-11-27T07:41:29.274Z"
-    },
-    {
-      "id": "87499c69-a7cc-455d-8689-8428595f8252",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnmvkh-1zgrt9",
-      "name": "שמיכת חורף ממולאת לונה זוגי\n 220X200 ס\"מ לבן+מוקה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124952036-z437fm.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnmvkh-1zgrt9",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.631Z"
-    },
-    {
-      "id": "b45a110b-8e62-4935-8dbc-19a135c3ce9f",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnapvr-xdt7jx",
-      "name": "שמיכת חורף ממולאת לונה זוגי\n 220X200 ס\"מ לבן+אפור",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794124979320-jhg3n9.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnapvr-xdt7jx",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.635Z"
-    },
-    {
-      "id": "3ddafdaa-f60c-4a29-a093-fc9fb523a46d",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnkchvl-a9z4pd",
-      "name": "שמיכת חורף ממולאת לונה זוגי\n 220X200 ס\"מ לבן+כחול",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnkchvl-a9z4pd",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.625Z"
-    },
-    {
-      "id": "eb33cdeb-6b38-4381-9841-b6dfb33af9c8",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnvrvd-glvety",
-      "name": "שמיכת חורף ממולאת לונה זוגי\n 220X200 ס\"מ לבן+ורוד",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 119.9,
-      "base_price": 249.9,
-      "sale_price": 119.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794125013754-yfedo.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-zvgy-220x200-sm-lbnvrvd-glvety",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.637Z"
-    },
-    {
-      "id": "b3adadc0-6e87-44bc-b936-ef6d42d5ad14",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnkchvl-6a8b1s",
-      "name": "שמיכת חורף ממולאת לונה יחיד\n 150X200 ס\"מ לבן+כחול",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnkchvl-6a8b1s",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.632Z"
-    },
-    {
-      "id": "742067eb-b2b9-4214-9680-bef3d3d652a9",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbntvrkyz-1zffba",
-      "name": "שמיכת חורף ממולאת לונה יחיד\n 150X200 ס\"מ לבן+טורקיז",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794125025129-muzk3a.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbntvrkyz-1zffba",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.754Z"
-    },
-    {
-      "id": "aca5f166-e661-4727-9b52-7caad8730b35",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnapvr-notybo",
-      "name": "שמיכת חורף ממולאת לונה יחיד\n 150X200 ס\"מ לבן+אפור",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794125036734-9pnkom.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnapvr-notybo",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.633Z"
-    },
-    {
-      "id": "3687968b-d572-47ff-8a2a-89c6f6ca0593",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnmvkh-dcc2qx",
-      "name": "שמיכת חורף ממולאת לונה יחיד\n 150X200 ס\"מ לבן+מוקה",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794125048526-vauvcr.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnmvkh-dcc2qx",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.699Z"
-    },
-    {
-      "id": "a404b17a-7b24-4a1a-ac98-d36992cbaac2",
-      "slug": "shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnvrvd-ewh7x2",
-      "name": "שמיכת חורף ממולאת לונה יחיד\n 150X200 ס\"מ לבן+ורוד",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 99.9,
-      "base_price": 199.9,
-      "sale_price": 99.9,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1794125060584-cm5qb9g.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-chvrp-mmvlat-lvnh-ychyd-150x200-sm-lbnvrvd-ewh7x2",
-      "categories": [
-        "שמיכות חורף"
-      ],
-      "updated_at": "2026-11-13T06:15:39.751Z"
+      "updated_at": "2026-12-10T13:29:39.514Z"
     },
     {
       "id": "526f76db-63c3-4109-bce1-989402095362",
@@ -10684,32 +10667,6 @@
       "updated_at": "2026-11-13T06:16:39.931Z"
     },
     {
-      "id": "5cb671fb-8314-4d89-861c-6341ab267830",
-      "slug": "shtych-dgm-nexo-mydvt-50x80-sm-tsba-bz-id909-9e3yd7",
-      "name": "שטיח דגם NEXO מידות : 50X80 ס\"מ\nצבע בז' ID909 ",
-      "name_translations": {},
-      "description": "",
-      "short_description": "שטיח איכותי בעיצוב מודרני, המשלב נוחות, עמידות ותחזוקה קלה, ומתאים לכל חלל בבית.",
-      "sku": null,
-      "brand": null,
-      "price": 23.92,
-      "base_price": 29.9,
-      "sale_price": 23.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1785131024231-9lqpc6.webp",
-        "https://streetstock.co.il/assets/product-1787898275423-0uhcj8.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-dgm-nexo-mydvt-50x80-sm-tsba-bz-id909-9e3yd7",
-      "categories": [
-        "שטיחי אמבטיה",
-        "שטיחי מטבח"
-      ],
-      "updated_at": "2026-11-13T06:16:41.327Z"
-    },
-    {
       "id": "5f5d7726-bc01-4184-9b95-84e7085298ee",
       "slug": "tsntsnt-achsvn-1200-ml-i-dgm-avpk-id492-qqyz4j",
       "name": "צנצנת אחסון 1200 מ\"ל I דגם \"אופק\"\nID492",
@@ -12775,27 +12732,27 @@
     },
     {
       "id": "fb274985-2438-464d-8b41-88e85a866308",
-      "slug": "shmykt-pvk-dgm-dvbay-ychyd-d55kur",
+      "slug": "shmykt-pvk-dgm-dvbay-ychyd-73hmo0",
       "name": "שמיכת פוך דגם דובאי יחיד",
       "name_translations": {},
       "description": "",
       "short_description": "שמיכת פוך יוקרתית עשוי 100% כותנה בצפיפות חוטים גבוהה\nבמילוי 400 גרם של סיבי סיליקון רכים FOUCK SILK.",
       "sku": null,
       "brand": null,
-      "price": 159.92,
-      "base_price": 199.9,
-      "sale_price": 159.92,
+      "price": 199.9,
+      "base_price": 399.9,
+      "sale_price": 199.9,
       "currency": "ILS",
       "images": [
         "https://streetstock.co.il/assets/product-1782029504294-l96mlj.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shmykt-pvk-dgm-dvbay-ychyd-d55kur",
+      "url": "https://streetstock.co.il/product/shmykt-pvk-dgm-dvbay-ychyd-73hmo0",
       "categories": [
         "שמיכות חורף"
       ],
-      "updated_at": "2026-11-13T06:16:57.428Z"
+      "updated_at": "2026-12-10T12:00:33.441Z"
     },
     {
       "id": "19da7e32-718b-49c0-89bb-a529a8b1fd77",
@@ -15237,9 +15194,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-shrvn-vn7drg",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:14.149Z"
+      "updated_at": "2026-12-10T13:33:09.319Z"
     },
     {
       "id": "a71138f3-8b31-455a-8b8c-3f90e530f869",
@@ -15261,9 +15219,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-nbdh-apvr-2gxgkn",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:14.120Z"
+      "updated_at": "2026-12-10T13:33:09.650Z"
     },
     {
       "id": "2897fa52-2047-4fd5-9dd4-d328b6ae378a",
@@ -15285,9 +15244,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-agm-ni31oa",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:14.141Z"
+      "updated_at": "2026-12-10T13:33:09.539Z"
     },
     {
       "id": "129534c6-7114-4b10-80ee-b2aa8c88ba21",
@@ -15309,9 +15269,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-apryl-r1srwm",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.205Z"
+      "updated_at": "2026-12-10T13:33:09.429Z"
     },
     {
       "id": "b343cad0-74b4-419a-af03-ca0813ccab7e",
@@ -15355,9 +15316,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-nbdh-tvrkyz-0t59r1",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.205Z"
+      "updated_at": "2026-12-10T13:33:09.761Z"
     },
     {
       "id": "5b5482b5-93f1-41c6-8338-2abfe253f1a2",
@@ -15379,9 +15341,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-nbdh-brk-e3i6r4",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.255Z"
+      "updated_at": "2026-12-10T13:33:08.989Z"
     },
     {
       "id": "3ca2f1b1-1227-4393-a45d-768965b082b6",
@@ -15403,9 +15366,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-abn-u2xlkb",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.263Z"
+      "updated_at": "2026-12-10T13:33:10.210Z"
     },
     {
       "id": "2faff163-9ffb-40d7-9f32-a37e580c4557",
@@ -15427,37 +15391,14 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-nbdh-kchvl-whtzi4",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.345Z"
-    },
-    {
-      "id": "e1793fe9-afa7-421a-a70b-c3aae524398f",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-kvsmvy-tsba-lbnbz-ru2tyo",
-      "name": "סט מצעים כותנה פרקל דגם קוסמוי צבע לבן+בז'",
-      "name_translations": {},
-      "description": "",
-      "short_description": "מערכת מצעים יוקרתית עשויה 100% כותנה בעיצוב פרנזים גליים ומלמלה\r\nמידות מיטה זוגית 1.6 : סדין 160X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')\r\n\r\nמידות מיטה זוגית 1.8 : סדין 180X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')",
-      "sku": null,
-      "brand": null,
-      "price": 199.92,
-      "base_price": 249.9,
-      "sale_price": 199.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1780837748386-oawkwv.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-kvsmvy-tsba-lbnbz-ru2tyo",
-      "categories": [
-        "סט מצעים 100% כותנה"
-      ],
-      "updated_at": "2026-11-13T06:17:16.351Z"
+      "updated_at": "2026-12-10T13:33:09.987Z"
     },
     {
       "id": "ac1e8759-3718-4c62-9581-906d0204c510",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-apvr-9tfu2b",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-apvr-4f1mjc",
       "name": "סט מצעים כותנה פרקל דגם עמנואל צבע אפור",
       "name_translations": {},
       "description": "",
@@ -15473,59 +15414,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-apvr-9tfu2b",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-apvr-4f1mjc",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:16.351Z"
-    },
-    {
-      "id": "3f18f066-b4cf-4a84-8cf7-a56602a72600",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-pkan-tsba-lbn-taqznr",
-      "name": "סט מצעים כותנה פרקל דגם פקאן צבע לבן",
-      "name_translations": {},
-      "description": "",
-      "short_description": "מערכת מצעים יוקרתית עשויה 100% כותנה בעיצוב פרנזים גליים ומלמלה\r\nמידות מיטה זוגית 1.6 : סדין 160X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')\r\n\r\nמידות מיטה זוגית 1.8 : סדין 180X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')",
-      "sku": null,
-      "brand": null,
-      "price": 199.92,
-      "base_price": 249.9,
-      "sale_price": 199.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1780837748066-7674be.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-pkan-tsba-lbn-taqznr",
-      "categories": [
-        "סט מצעים 100% כותנה"
-      ],
-      "updated_at": "2026-11-13T06:17:18.277Z"
-    },
-    {
-      "id": "d7ebcc42-f919-4d47-a9c5-28afa80fcc97",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-kvsmvy-tsba-lbn-bbgtsm",
-      "name": "סט מצעים כותנה פרקל דגם קוסמוי צבע לבן",
-      "name_translations": {},
-      "description": "",
-      "short_description": "מערכת מצעים יוקרתית עשויה 100% כותנה בעיצוב פרנזים גליים ומלמלה\r\nמידות מיטה זוגית 1.6 : סדין 160X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')\r\n\r\nמידות מיטה זוגית 1.8 : סדין 180X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')",
-      "sku": null,
-      "brand": null,
-      "price": 199.92,
-      "base_price": 249.9,
-      "sale_price": 199.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1780837747978-kmd9lo.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-kvsmvy-tsba-lbn-bbgtsm",
-      "categories": [
-        "סט מצעים 100% כותנה"
-      ],
-      "updated_at": "2026-11-13T06:17:18.276Z"
+      "updated_at": "2026-12-10T13:33:10.873Z"
     },
     {
       "id": "56d878d8-e449-4f6f-8e5b-ced4274cd4ad",
@@ -15547,9 +15441,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-lbn-k82scq",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.339Z"
+      "updated_at": "2026-12-10T13:33:10.540Z"
     },
     {
       "id": "c8c691c8-240f-4d54-ace2-ca077b393799",
@@ -15571,9 +15466,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-hvm-styyl-dgm-nbdh-vrvd-72vrr1",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.344Z"
+      "updated_at": "2026-12-10T13:33:10.983Z"
     },
     {
       "id": "a660e35c-3115-40aa-8e1d-af854716692c",
@@ -15595,9 +15491,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-rvmy-tsba-lbn-kcgffa",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.344Z"
+      "updated_at": "2026-12-10T13:33:11.094Z"
     },
     {
       "id": "ba11b6f1-1c83-4520-a954-46b38350ea54",
@@ -15619,9 +15516,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-amnval-tsba-mvkh-gae36l",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.345Z"
+      "updated_at": "2026-12-10T13:33:09.873Z"
     },
     {
       "id": "0df88da6-8fd8-494c-81a9-270686931cc6",
@@ -15643,9 +15541,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-sndrh-tsba-lbn-7oiy0t",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.406Z"
+      "updated_at": "2026-12-10T13:33:10.430Z"
     },
     {
       "id": "d73ee067-4cd3-4b08-a703-66ca64b30ad7",
@@ -15667,9 +15566,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-kykh-tsba-lbn-0hmfk9",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.471Z"
+      "updated_at": "2026-12-10T13:33:10.097Z"
     },
     {
       "id": "6dd8d423-3bbc-41f0-b29c-dc1a6008fca4",
@@ -15691,9 +15591,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-amndh-tsba-mvkh-0vj2p1",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.521Z"
+      "updated_at": "2026-12-10T13:33:11.209Z"
     },
     {
       "id": "7b50eac4-ace0-4ab4-b66e-1293261c2508",
@@ -15715,9 +15616,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-louie-tsba-apvr-khh-ujpgnh",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:18.525Z"
+      "updated_at": "2026-12-10T13:33:11.322Z"
     },
     {
       "id": "9722c6b3-a9cb-4d96-939f-73d35ab16da0",
@@ -15739,9 +15641,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-svpyh-tsba-lbn-hvj7om",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.128Z"
+      "updated_at": "2026-12-10T13:33:11.546Z"
     },
     {
       "id": "eafbdc1c-39f4-4727-b538-fe821549dd14",
@@ -15763,9 +15666,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-mvnh-tsba-lbn-brmeen",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.193Z"
+      "updated_at": "2026-12-10T13:33:09.208Z"
     },
     {
       "id": "ce8c8341-8f7d-4e5e-8b3c-8446088ce019",
@@ -15787,9 +15691,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-ayzbl-tsba-lbn-gjrt9w",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.108Z"
+      "updated_at": "2026-12-10T13:33:11.657Z"
     },
     {
       "id": "348776bc-6d51-4e72-a8a4-4e6e5a762fd3",
@@ -15811,9 +15716,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-ayzbl-tsba-mvkh-itvlzi",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.133Z"
+      "updated_at": "2026-12-10T13:33:11.884Z"
     },
     {
       "id": "bf990690-a9a2-4505-86be-57a57f9058c3",
@@ -15835,9 +15741,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-alynh-tsba-lbn-0thhyk",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.135Z"
+      "updated_at": "2026-12-10T13:33:11.771Z"
     },
     {
       "id": "a4bca12e-555d-45cf-80dd-17141c6221dc",
@@ -15859,33 +15766,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-dgm-amndh-tsba-lbn-guwi18",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.107Z"
-    },
-    {
-      "id": "fac6a2a7-4ec8-4599-80e6-af58812ac785",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-louie-tsba-apvr-bhyr-n1dsds",
-      "name": "סט מצעים כותנה פרקל דגם LOUIE צבע אפור בהיר",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סט מצעים איכותי במיוחד עשוי 100% פרקל כותנה בצפיפות 200 חוטים למ\"ר מבד נעים למגע במיוחד עם רקמה מלכותית\r\nמידות מיטה זוגית 1.6 : סדין 160X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')\r\n\r\nמידות מיטה זוגית 1.8 : סדין 180X200 ס\"מ\r\nציפה לפוך : 200X220 ס\"מ \r\nציפה לכרית : 50X70 ס\"מ (2יח')",
-      "sku": null,
-      "brand": null,
-      "price": 199.92,
-      "base_price": 249.9,
-      "sale_price": 199.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1780837743134-erzwpg.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-louie-tsba-apvr-bhyr-n1dsds",
-      "categories": [
-        "סט מצעים 100% כותנה"
-      ],
-      "updated_at": "2026-11-13T06:17:21.136Z"
+      "updated_at": "2026-12-10T13:33:09.098Z"
     },
     {
       "id": "a261e71e-245b-4934-83c8-6f1de8b2cd5a",
@@ -15907,9 +15791,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-louie-tsba-lbn-7e38yh",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:21.135Z"
+      "updated_at": "2026-12-10T13:33:11.995Z"
     },
     {
       "id": "0a6debbf-e719-4777-9be8-e007531b40ef",
@@ -16019,9 +15904,10 @@
       "stock_status": "in_stock",
       "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-louie-tsba-shmnt-qx8d58",
       "categories": [
-        "סט מצעים 100% כותנה"
+        "סט מצעים 100% כותנה",
+        "סט מצעים כותנה"
       ],
-      "updated_at": "2026-11-13T06:17:23.663Z"
+      "updated_at": "2026-12-10T13:33:11.433Z"
     },
     {
       "id": "da7db340-a068-4575-bdde-b32749c40e75",
