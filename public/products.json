@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-10T13:33:32.325Z",
+  "generated_at": "2026-12-12T15:53:30.658Z",
   "base_url": "https://streetstock.co.il",
   "currency": "ILS",
   "count": 830,
@@ -28,7 +28,7 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:23.725Z"
+      "updated_at": "2026-12-10T13:34:38.675Z"
     },
     {
       "id": "2df6bc4c-0532-4d37-b5a2-ae154d19dc26",
@@ -53,7 +53,7 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:24.057Z"
+      "updated_at": "2026-12-10T13:35:10.785Z"
     },
     {
       "id": "0873271d-07f3-4191-a6c7-a50ec34370f5",
@@ -78,11 +78,11 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:23.614Z"
+      "updated_at": "2026-12-10T13:35:30.158Z"
     },
     {
       "id": "8e4a5202-024b-43a9-9a33-f20f0faaa806",
-      "slug": "st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-to9gef",
+      "slug": "st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-ue1bea",
       "name": "סט מצעים כותנה פרקל דגם קורולוניה HOMESTYLE",
       "name_translations": {},
       "description": "",
@@ -98,12 +98,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-to9gef",
+      "url": "https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-kvrvlvnyh-homestyle-ue1bea",
       "categories": [
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:24.277Z"
+      "updated_at": "2026-12-10T13:37:12.187Z"
     },
     {
       "id": "2bda0264-c225-4283-9b02-e14238871ead",
@@ -128,7 +128,7 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:23.949Z"
+      "updated_at": "2026-12-10T13:38:02.597Z"
     },
     {
       "id": "6421630a-a875-4334-be07-b895bee6a489",
@@ -153,7 +153,7 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:24.170Z"
+      "updated_at": "2026-12-10T13:38:42.447Z"
     },
     {
       "id": "2b77f6f3-b856-4225-b6ba-55c70b08e091",
@@ -178,7 +178,7 @@
         "סט מצעים כותנה",
         "סט מצעים 100% כותנה"
       ],
-      "updated_at": "2026-12-10T13:32:23.837Z"
+      "updated_at": "2026-12-10T13:39:19.048Z"
     },
     {
       "id": "639a8692-9a11-4298-a7bf-4021f5635316",
@@ -203,7 +203,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.700Z"
+      "updated_at": "2026-12-10T13:40:26.582Z"
     },
     {
       "id": "9a49d716-05d7-4408-bbbb-47d30ac47985",
@@ -228,7 +228,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.955Z"
+      "updated_at": "2026-12-10T13:40:53.137Z"
     },
     {
       "id": "5c45a34e-89c7-4dc9-a53c-4d662d2db5a7",
@@ -253,7 +253,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.599Z"
+      "updated_at": "2026-12-10T13:43:02.808Z"
     },
     {
       "id": "580cac5e-7637-4078-80b3-8cc19569e17e",
@@ -278,7 +278,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.496Z"
+      "updated_at": "2026-12-10T13:43:27.857Z"
     },
     {
       "id": "4fece253-044a-431f-80f5-29d736478e9d",
@@ -303,7 +303,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.171Z"
+      "updated_at": "2026-12-10T13:41:20.289Z"
     },
     {
       "id": "d498c734-650a-4d62-b40c-bf5506be94cb",
@@ -328,7 +328,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:11.057Z"
+      "updated_at": "2026-12-10T13:41:46.208Z"
     },
     {
       "id": "5337d573-0c55-4489-b85d-9f906d709691",
@@ -353,7 +353,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.394Z"
+      "updated_at": "2026-12-10T13:43:46.699Z"
     },
     {
       "id": "502f86cd-b885-4bb8-9e5a-5ce5a230eccf",
@@ -378,7 +378,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.291Z"
+      "updated_at": "2026-12-10T13:44:08.288Z"
     },
     {
       "id": "69d94d51-3575-4b12-b726-fa89538f2ed3",
@@ -403,7 +403,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.853Z"
+      "updated_at": "2026-12-10T13:42:10.270Z"
     },
     {
       "id": "38cc99b1-1f15-4e16-934e-637d6385b7e3",
@@ -428,7 +428,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:30:10.068Z"
+      "updated_at": "2026-12-10T13:42:38.605Z"
     },
     {
       "id": "426eb76f-a834-4540-aed9-67c6ca6c8491",
@@ -792,7 +792,7 @@
     },
     {
       "id": "c5ad374c-8ff0-47f4-9e13-239c7af6d625",
-      "slug": "aglt-shrvt-akryl-dgm-pure-3-kvmvt-id437-2-8ovevt",
+      "slug": "aglt-shrvt-akryl-dgm-pure-3-kvmvt-id437-2-pz6x6t",
       "name": "עגלת שרות אקריל דגם PURE\n3 קומות ID437 (2)",
       "name_translations": {},
       "description": "",
@@ -804,16 +804,15 @@
       "sale_price": 159.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1794142337209-q0tjk.webp",
         "https://streetstock.co.il/assets/product-1794142302287-ocpkbn.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/aglt-shrvt-akryl-dgm-pure-3-kvmvt-id437-2-8ovevt",
+      "url": "https://streetstock.co.il/product/aglt-shrvt-akryl-dgm-pure-3-kvmvt-id437-2-pz6x6t",
       "categories": [
         "עגלות שירות"
       ],
-      "updated_at": "2026-11-13T06:26:11.563Z"
+      "updated_at": "2026-12-10T13:51:56.372Z"
     },
     {
       "id": "43465dfd-77f1-472f-9e94-b5c205b742a4",
@@ -841,7 +840,7 @@
     },
     {
       "id": "d0466802-d2d0-4214-bf1a-c6fd298d5db4",
-      "slug": "aglt-shrvt-akryl-dgm-pure-4-kvmvt-id436-2-s9c9ko",
+      "slug": "aglt-shrvt-akryl-dgm-pure-4-kvmvt-id436-2-uogm8r",
       "name": "עגלת שרות אקריל דגם PURE\n4 קומות ID436 (2)",
       "name_translations": {},
       "description": "",
@@ -853,16 +852,15 @@
       "sale_price": 199.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1794142341793-c73ol1.webp",
         "https://streetstock.co.il/assets/product-1794142327485-7znhcs.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/aglt-shrvt-akryl-dgm-pure-4-kvmvt-id436-2-s9c9ko",
+      "url": "https://streetstock.co.il/product/aglt-shrvt-akryl-dgm-pure-4-kvmvt-id436-2-uogm8r",
       "categories": [
         "עגלות שירות"
       ],
-      "updated_at": "2026-11-13T06:26:10.654Z"
+      "updated_at": "2026-12-10T13:52:16.777Z"
     },
     {
       "id": "d444ac97-fbca-46da-b38a-74f03541faa0",
@@ -2570,7 +2568,7 @@
     },
     {
       "id": "526f76db-63c3-4109-bce1-989402095362",
-      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-apvr-khh-uanu1q",
+      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-apvr-khh-yfji8o",
       "name": "שטיח סלון דגם פלמינו 160X220 ס\"מ אפור כהה",
       "name_translations": {},
       "description": "",
@@ -2582,19 +2580,19 @@
       "sale_price": 279.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808113251-u35mare.webp"
+        "https://streetstock.co.il/assets/product-1796910532229-t7zbc.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-apvr-khh-uanu1q",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-apvr-khh-yfji8o",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:49:13.591Z"
     },
     {
       "id": "53f1e12a-1ab1-4d1f-be9d-b484b6f46888",
-      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-lbn-em44hk",
+      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-lbn-epquno",
       "name": "שטיח סלון דגם פלמינו 160X220 ס\"מ לבן",
       "name_translations": {},
       "description": "",
@@ -2606,19 +2604,19 @@
       "sale_price": 279.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808125517-hencvv.webp"
+        "https://streetstock.co.il/assets/product-1796910578280-gg150e.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-lbn-em44hk",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-lbn-epquno",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:50:02.935Z"
     },
     {
       "id": "011b8bde-cb32-41c5-afae-5acedc3c6c71",
-      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-mvkh-9o4umo",
+      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-mvkh-qtau2r",
       "name": "שטיח סלון דגם פלמינו 160X220 ס\"מ מוקה",
       "name_translations": {},
       "description": "",
@@ -2630,19 +2628,19 @@
       "sale_price": 279.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808137727-9ct4bbc.webp"
+        "https://streetstock.co.il/assets/product-1796910601403-fa1pw.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-mvkh-9o4umo",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-mvkh-qtau2r",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:50:24.058Z"
     },
     {
       "id": "1ce4e7ea-2dc6-44ce-8b7c-1dc8ad765039",
-      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-apvr-bhyr-o37dfk",
+      "slug": "shtych-slvn-dgm-plmynv-160x220-sm-apvr-bhyr-610s6y",
       "name": "שטיח סלון דגם פלמינו 160X220 ס\"מ אפור בהיר",
       "name_translations": {},
       "description": "",
@@ -2654,19 +2652,19 @@
       "sale_price": 279.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808158272-mkiizg.webp"
+        "https://streetstock.co.il/assets/product-1796910623759-hky4ef.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-apvr-bhyr-o37dfk",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-160x220-sm-apvr-bhyr-610s6y",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:50:43.382Z"
     },
     {
       "id": "00efd3b4-48e4-4ddc-87de-bf8f5e91c6cc",
-      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-mvkh-9u23rj",
+      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-mvkh-y3jtzt",
       "name": "שטיח סלון דגם פלמינו 200X290 ס\"מ מוקה",
       "name_translations": {},
       "description": "",
@@ -2678,19 +2676,19 @@
       "sale_price": 379.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808200215-dzyazi.webp"
+        "https://streetstock.co.il/assets/product-1796910640996-tu7q4p.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-mvkh-9u23rj",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-mvkh-y3jtzt",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:51:01.826Z"
     },
     {
       "id": "44648fac-0e27-4474-abc4-cd2bb2602123",
-      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-lbn-sw5et1",
+      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-lbn-q2cxun",
       "name": "שטיח סלון דגם פלמינו 200X290 ס\"מ לבן",
       "name_translations": {},
       "description": "",
@@ -2702,15 +2700,15 @@
       "sale_price": 379.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808245622-z6ce2i.webp"
+        "https://streetstock.co.il/assets/product-1796910659333-f26n3.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-lbn-sw5et1",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-lbn-q2cxun",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:51:24.365Z"
     },
     {
       "id": "0d94a95d-0c43-4b0b-9412-ed7dc85b1c63",
@@ -2762,7 +2760,7 @@
     },
     {
       "id": "271a9622-be36-4eaf-8f13-e1df0b75a62d",
-      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-apvr-khh-qx8kvu",
+      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-apvr-khh-j8gbu0",
       "name": "שטיח סלון דגם פלמינו 200X290 ס\"מ אפור כהה",
       "name_translations": {},
       "description": "",
@@ -2774,19 +2772,19 @@
       "sale_price": 379.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808254264-e50u9.webp"
+        "https://streetstock.co.il/assets/product-1796910682186-qikbnv.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-apvr-khh-qx8kvu",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-apvr-khh-j8gbu0",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:51:41.215Z"
     },
     {
       "id": "8a95664c-1e5c-4fb2-a6ad-45786834403c",
-      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-apvr-bhyr-xt8irw",
+      "slug": "shtych-slvn-dgm-plmynv-200x290-sm-apvr-bhyr-gg709g",
       "name": "שטיח סלון דגם פלמינו 200X290 ס\"מ אפור בהיר",
       "name_translations": {},
       "description": "",
@@ -2798,15 +2796,15 @@
       "sale_price": 379.9,
       "currency": "ILS",
       "images": [
-        "https://streetstock.co.il/assets/product-1791808268271-bdems8.webp"
+        "https://streetstock.co.il/assets/product-1796910702265-7egdh.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-apvr-bhyr-xt8irw",
+      "url": "https://streetstock.co.il/product/shtych-slvn-dgm-plmynv-200x290-sm-apvr-bhyr-gg709g",
       "categories": [
         "שטיחי סלון"
       ],
-      "updated_at": "2026-11-26T07:27:09.500Z"
+      "updated_at": "2026-12-10T13:52:05.053Z"
     },
     {
       "id": "86748229-aa96-4114-a61d-52be86ef1a37",
