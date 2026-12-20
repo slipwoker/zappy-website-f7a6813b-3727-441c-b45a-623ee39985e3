@@ -1,9 +1,9 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-20T08:50:18.468Z",
+  "generated_at": "2026-12-20T11:14:09.060Z",
   "base_url": "https://streetstock.co.il",
   "currency": "ILS",
-  "count": 843,
+  "count": 841,
   "products": [
     {
       "id": "ef350821-b2a8-4002-8c80-9a20cef7f2d2",
@@ -19595,30 +19595,6 @@
       "updated_at": "2026-11-13T06:18:01.419Z"
     },
     {
-      "id": "888498e9-15bb-47eb-b5ad-2efe6d8efb31",
-      "slug": "st-4-kvpsavt-achsvn-akryly-dgm-adn-900-ml-b07dqc",
-      "name": "סט 4 קופסאות אחסון אקרילי דגם \"עדן\" 900 מ\"ל ",
-      "name_translations": {},
-      "description": "<p><br></p>",
-      "short_description": "\n",
-      "sku": "7.25588E+12",
-      "brand": null,
-      "price": 79.92,
-      "base_price": 99.9,
-      "sale_price": 79.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1780837647366-bdqugh.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-4-kvpsavt-achsvn-akryly-dgm-adn-900-ml-b07dqc",
-      "categories": [
-        "צנצנות אקריל"
-      ],
-      "updated_at": "2026-11-13T06:18:01.438Z"
-    },
-    {
       "id": "a9b9b11a-5f55-44ea-98bb-3dc09616e055",
       "slug": "st-5-kvpsavt-achsvn-akryly-dgm-adn-700-ml-j4allw",
       "name": "סט 5 קופסאות אחסון אקרילי דגם \"עדן\" 700 מ\"ל",
@@ -19909,30 +19885,6 @@
         "צנצנות אקריל"
       ],
       "updated_at": "2026-11-13T06:18:04.363Z"
-    },
-    {
-      "id": "ab0691bf-66b2-431f-9416-40fd4896d5cb",
-      "slug": "st-10-kvpsavt-achsvn-akryly-dgm-adn-150-ml-gk75cp",
-      "name": "סט 10 קופסאות אחסון אקרילי דגם \"עדן\" 150 מ\"ל",
-      "name_translations": {},
-      "description": "<p><br></p>",
-      "short_description": null,
-      "sku": "7.29012E+12",
-      "brand": null,
-      "price": 79.92,
-      "base_price": 99.9,
-      "sale_price": 79.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1781503740389-j8dfht.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-10-kvpsavt-achsvn-akryly-dgm-adn-150-ml-gk75cp",
-      "categories": [
-        "צנצנות אקריל"
-      ],
-      "updated_at": "2026-11-13T06:18:04.364Z"
     },
     {
       "id": "56d36c81-a31e-4596-9d60-35692666c65e",

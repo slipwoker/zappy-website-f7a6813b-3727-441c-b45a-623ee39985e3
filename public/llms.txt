@@ -68,7 +68,7 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 843** (showing first 200; full catalog at https://streetstock.co.il/products.json)
+**Total active products: 841** (showing first 200; full catalog at https://streetstock.co.il/products.json)
 
 ### מארז 3 קופסאות נעליים אקריל
 ID785 
