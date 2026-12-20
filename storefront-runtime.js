@@ -7906,6 +7906,59 @@ function stripHtmlToText(html) {
     return '';
   }
   
+  /* ZAPPY_SEARCH_RESULT_PRICE_V1 */
+  // Price shown on a search suggestion row. Follows the product card rules so
+  // the dropdown never advertises a price the shopper will not pay: the sale /
+  // seasonal / customer price with the price it replaces struck through,
+  // "Starting at" for a variant price range, nothing when the price is hidden.
+  function getSearchResultPriceHtml(p) {
+    try {
+      if (!p || (p.custom_fields && p.custom_fields.showPrice === false)) return '';
+      var money = function(n) {
+        if (typeof formatMoney === 'function') return formatMoney(n);
+        var cur = (typeof t !== 'undefined' && t && t.currency) || '';
+        return cur + (parseFloat(n) || 0).toFixed(2);
+      };
+      var struck = function(n) {
+        return ' <span class="search-result-original-price" style="text-decoration:line-through;color:var(--text-secondary,#6b7280);font-weight:400;font-size:0.85em;">' + money(n) + '</span>';
+      };
+      // Seasonal, then customer discount — each one replaces the price before it.
+      var discount = function(view) {
+        if (typeof applySeasonalToPrice === 'function') {
+          var seasonal = applySeasonalToPrice(view.price, p.id);
+          if (seasonal && seasonal.applied) { view.original = view.price; view.price = seasonal.price; }
+        }
+        if (typeof hasActiveCustomerDiscountCfg === 'function' && hasActiveCustomerDiscountCfg() && typeof applyCustomerPercentToPrice === 'function') {
+          var customer = applyCustomerPercentToPrice(view.price, p.id);
+          if (customer && customer.applied) { view.original = view.price; view.price = customer.price; }
+        }
+        return view;
+      };
+
+      var variantMin = parseFloat(p.variant_min_price);
+      var variantMax = parseFloat(p.variant_max_price);
+      var hasVariantPriceRange = parseInt(p.variant_count || 0, 10) > 1 && parseInt(p.variant_price_count || 0, 10) > 1 &&
+        isFinite(variantMin) && isFinite(variantMax) && variantMin !== variantMax;
+      if (hasVariantPriceRange) {
+        var fallbackLabel = (typeof t !== 'undefined' && t && t.startingAt) || 'Starting at';
+        var startingAt = (typeof getEcomText === 'function') ? getEcomText('startingAt', fallbackLabel) : fallbackLabel;
+        var from = discount({ price: variantMin, original: null });
+        return startingAt + ' ' + money(from.price) + (from.price !== variantMin ? struck(variantMin) : '');
+      }
+
+      var listPrice = parseFloat(p.price);
+      if (!isFinite(listPrice)) return '';
+      var salePrice = parseFloat(p.sale_price);
+      var view = (isFinite(salePrice) && salePrice < listPrice)
+        ? { price: salePrice, original: listPrice }
+        : { price: listPrice, original: null };
+      discount(view);
+      return money(view.price) + (view.original !== null && view.price < view.original ? struck(view.original) : '');
+    } catch (e) {
+      return '';
+    }
+  }
+
   function renderSearchResults(results, query) {
     const container = document.getElementById('nav-search-results');
     if (!container) return;
@@ -7933,7 +7986,7 @@ function stripHtmlToText(html) {
         (p.images?.[0] ? '<img src="' + escapeSearchHtml(resolveProductImageUrl(p.images[0])) + '" alt="' + escapeSearchHtml(p.name || '') + '" class="search-result-img">' : '<div class="search-result-img"></div>') +
         '<div class="search-result-info">' +
           '<div class="search-result-name">' + escapeSearchHtml(p.name || '') + '</div>' +
-          '<div class="search-result-price">' + formatMoney(p.price) + '</div>' +
+          '<div class="search-result-price">' + getSearchResultPriceHtml(p) + '</div>' +
         '</div>' +
       '</a>';
     }).join('');
@@ -8504,7 +8557,7 @@ function stripHtmlToText(html) {
     var isPreviewMode = window.location.pathname.includes('preview-fullscreen') || window.location.pathname.includes('/api/website/preview');
     
     let html = matches.slice(0, SEARCH_DROPDOWN_LIMIT).map(function(p) {
-      const price = formatSearchPrice(p && p.price);
+      const price = (typeof getSearchResultPriceHtml === 'function' ? getSearchResultPriceHtml(p) : formatSearchPrice(p && p.price));
       const img = p.images && p.images[0] ? resolveProductImageUrl(p.images[0]) : '';
       var productUrl;
       if (isPreviewMode) {

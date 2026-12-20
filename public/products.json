@@ -1,10 +1,178 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-12T15:53:30.658Z",
+  "generated_at": "2026-12-20T08:50:18.468Z",
   "base_url": "https://streetstock.co.il",
   "currency": "ILS",
-  "count": 830,
+  "count": 843,
   "products": [
+    {
+      "id": "ef350821-b2a8-4002-8c80-9a20cef7f2d2",
+      "slug": "marz-3-kvpsavt-nalyym-akryl-id785-6rilv2",
+      "name": "מארז 3 קופסאות נעליים אקריל\nID785 \n",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 129.9,
+      "base_price": 199.9,
+      "sale_price": 129.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756352650-0fb6ux.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-3-kvpsavt-nalyym-akryl-id785-6rilv2",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:46:06.398Z"
+    },
+    {
+      "id": "9268112f-6d3b-4288-ba3c-595fc1083b9a",
+      "slug": "ntlh-mhvdrt-akryl-tsba-nytsvtsvt-ksp-id1244-hwwdhy",
+      "name": "נטלה מהודרת אקריל צבע ניצוצות כסף\nID1244 ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 39.92,
+      "base_price": 49.9,
+      "sale_price": 39.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756379699-k2ivdy.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/ntlh-mhvdrt-akryl-tsba-nytsvtsvt-ksp-id1244-hwwdhy",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:46:29.061Z"
+    },
+    {
+      "id": "2a2783c5-716e-4f93-86cd-1bb218ea5724",
+      "slug": "ntlh-mhvdrt-akryl-tsba-lbn-id1243-qk3ue6",
+      "name": "נטלה מהודרת אקריל צבע לבן\nID1243 ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 39.92,
+      "base_price": 49.9,
+      "sale_price": 39.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756402696-omd22.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/ntlh-mhvdrt-akryl-tsba-lbn-id1243-qk3ue6",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:47:08.083Z"
+    },
+    {
+      "id": "b2219a76-dcc0-4f36-a38a-11fc7f5d7eac",
+      "slug": "ntlh-mhvdrt-akrylyt-tsba-shchvr-id771-f9xc8k",
+      "name": "נטלה מהודרת אקרילית\nצבע שחור ID771 ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 39.92,
+      "base_price": 49.9,
+      "sale_price": 39.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756593797-1hfe1.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-tsba-shchvr-id771-f9xc8k",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:50:02.316Z"
+    },
+    {
+      "id": "1db1cd3c-b29d-490d-bd1b-23ce777a3702",
+      "slug": "st-10-kvpsavt-nalyym-shkvpvt-id1245-d1vfep",
+      "name": "סט 10 קופסאות נעליים שקופות\nID1245 ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 229.9,
+      "base_price": 299.9,
+      "sale_price": 229.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756505753-s9r4bj.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/st-10-kvpsavt-nalyym-shkvpvt-id1245-d1vfep",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:48:41.104Z"
+    },
+    {
+      "id": "ba56fb8d-bf66-40fc-9996-a059a3be950c",
+      "slug": "dly-shtyph-akryl-10-lytr-id1242-2fhyiv",
+      "name": "דלי שטיפה אקריל 10 ליטר\nID1242 ",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 29.9,
+      "base_price": 49.9,
+      "sale_price": 29.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797756544714-867aah.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/dly-shtyph-akryl-10-lytr-id1242-2fhyiv",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:49:42.644Z"
+    },
+    {
+      "id": "a7558b56-6c14-45b2-a542-cc75ad7ec809",
+      "slug": "marz-10-kvlby-ktyph-lyldym-tsba-shchvr-mclq40",
+      "name": "מארז 10 קולבי קטיפה לילדים צבע שחור",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 14.9,
+      "base_price": 19.9,
+      "sale_price": 14.9,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1797233938900-p1irkw.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-kvlby-ktyph-lyldym-tsba-shchvr-mclq40",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:39:15.464Z"
+    },
     {
       "id": "26937380-d6c9-4fa8-9ce1-cc78fa0c6493",
       "slug": "st-mtsaym-kvtnh-prkl-dgm-mrysh-homestyle-edupr3",
@@ -182,11 +350,11 @@
     },
     {
       "id": "639a8692-9a11-4298-a7bf-4021f5635316",
-      "slug": "markt-chvrp-baly-chvm-wm83ls",
-      "name": "מערכת חורף באלי חום",
+      "slug": "st-mtsaym-plnl-baly-chvm-ph361a",
+      "name": "סט מצעים פלנל באלי חום",
       "name_translations": {},
       "description": "<p>מערכת מצעים חורפית פלנל עם שמיכה מפנקת מערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות. קיים ב-4 מידות : יחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳). מיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳). זוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). קינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). הבחירה המושלמת לחורף חמים ומפנק!</p>",
-      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "short_description": "מערכת מצעים חורפית פלנל\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת סדין , זוג ציפיות וציפה לפוך.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
       "sku": null,
       "brand": null,
       "price": 189.9,
@@ -198,20 +366,20 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/markt-chvrp-baly-chvm-wm83ls",
+      "url": "https://streetstock.co.il/product/st-mtsaym-plnl-baly-chvm-ph361a",
       "categories": [
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:40:26.582Z"
+      "updated_at": "2026-12-14T10:08:12.784Z"
     },
     {
       "id": "9a49d716-05d7-4408-bbbb-47d30ac47985",
-      "slug": "markt-chvrp-baly-shchvr-km4er0",
-      "name": "מערכת חורף באלי שחור",
+      "slug": "st-mtsaym-plnl-baly-shchvr-bn4r3j",
+      "name": "סט מצעים פלנל באלי שחור",
       "name_translations": {},
       "description": "<p>מערכת מצעים חורפית פלנל עם שמיכה מפנקת מערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות. קיים ב-4 מידות : יחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳). מיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳). זוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). קינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳). הבחירה המושלמת לחורף חמים ומפנק!</p>",
-      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "short_description": "מערכת מצעים חורפית פלנל\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת סדין , זוג ציפיות וציפה לפוך.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
       "sku": null,
       "brand": null,
       "price": 189.9,
@@ -223,12 +391,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/markt-chvrp-baly-shchvr-km4er0",
+      "url": "https://streetstock.co.il/product/st-mtsaym-plnl-baly-shchvr-bn4r3j",
       "categories": [
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:40:53.137Z"
+      "updated_at": "2026-12-14T10:08:12.836Z"
     },
     {
       "id": "5c45a34e-89c7-4dc9-a53c-4d662d2db5a7",
@@ -253,7 +421,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:43:02.808Z"
+      "updated_at": "2026-12-14T10:08:12.759Z"
     },
     {
       "id": "580cac5e-7637-4078-80b3-8cc19569e17e",
@@ -278,15 +446,15 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:43:27.857Z"
+      "updated_at": "2026-12-14T10:08:12.734Z"
     },
     {
       "id": "4fece253-044a-431f-80f5-29d736478e9d",
-      "slug": "markt-chvrp-baly-apvr-vj3huu",
-      "name": "מערכת חורף באלי אפור",
+      "slug": "st-mtsaym-plnl-baly-apvr-npb35e",
+      "name": "סט מצעים פלנל באלי אפור",
       "name_translations": {},
       "description": "",
-      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "short_description": "מערכת מצעים חורפית פלנל\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת סדין , זוג ציפיות וציפה לפוך.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
       "sku": null,
       "brand": null,
       "price": 189.9,
@@ -298,20 +466,20 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/markt-chvrp-baly-apvr-vj3huu",
+      "url": "https://streetstock.co.il/product/st-mtsaym-plnl-baly-apvr-npb35e",
       "categories": [
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:41:20.289Z"
+      "updated_at": "2026-12-14T10:08:12.655Z"
     },
     {
       "id": "d498c734-650a-4d62-b40c-bf5506be94cb",
-      "slug": "markt-chvrp-baly-lbn-4k8kee",
-      "name": "מערכת חורף באלי לבן",
+      "slug": "st-mtsaym-plnl-baly-lbn-q2plsy",
+      "name": "סט מצעים פלנל באלי לבן",
       "name_translations": {},
       "description": "",
-      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "short_description": "מערכת מצעים חורפית פלנל\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת סדין , זוג ציפיות וציפה לפוך.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
       "sku": null,
       "brand": null,
       "price": 189.9,
@@ -323,12 +491,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/markt-chvrp-baly-lbn-4k8kee",
+      "url": "https://streetstock.co.il/product/st-mtsaym-plnl-baly-lbn-q2plsy",
       "categories": [
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:41:46.208Z"
+      "updated_at": "2026-12-14T10:08:12.861Z"
     },
     {
       "id": "5337d573-0c55-4489-b85d-9f906d709691",
@@ -353,7 +521,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:43:46.699Z"
+      "updated_at": "2026-12-14T10:08:12.708Z"
     },
     {
       "id": "502f86cd-b885-4bb8-9e5a-5ce5a230eccf",
@@ -378,15 +546,15 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:44:08.288Z"
+      "updated_at": "2026-12-14T10:08:12.680Z"
     },
     {
       "id": "69d94d51-3575-4b12-b726-fa89538f2ed3",
-      "slug": "markt-chvrp-baly-shmnt-ucps3g",
-      "name": "מערכת חורף באלי שמנת",
+      "slug": "st-mtsaym-plnl-baly-shmnt-q82zro",
+      "name": "סט מצעים פלנל באלי שמנת",
       "name_translations": {},
       "description": "",
-      "short_description": "מערכת מצעים חורפית פלנל עם שמיכה מפנקת\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת שמיכה חורף מפנקת, סדין וציפיות לכריות.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, שמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
+      "short_description": "מערכת מצעים חורפית פלנל\nמערכת מצעים מפנקת מבד פלנל רך, נעים ומחמם, הכוללת סדין , זוג ציפיות וציפה לפוך.\nקיים ב-4 מידות :\nיחיד: סדין 90×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nמיטה וחצי: סדין 120×200, ציפה לשמיכה 150×200, ציפית 50×70 (1 יח׳).\nזוגי: סדין 160×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nקינג סייז: סדין 180×200, ציפה שמיכה 200×220, ציפיות 50×70 (2 יח׳).\nהבחירה המושלמת לחורף חמים ומפנק!",
       "sku": null,
       "brand": null,
       "price": 189.9,
@@ -398,12 +566,12 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/markt-chvrp-baly-shmnt-ucps3g",
+      "url": "https://streetstock.co.il/product/st-mtsaym-plnl-baly-shmnt-q82zro",
       "categories": [
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:42:10.270Z"
+      "updated_at": "2026-12-14T10:08:12.810Z"
     },
     {
       "id": "38cc99b1-1f15-4e16-934e-637d6385b7e3",
@@ -428,7 +596,7 @@
         "מערכות חורף/שמיכות",
         "שמיכות חורף"
       ],
-      "updated_at": "2026-12-10T13:42:38.605Z"
+      "updated_at": "2026-12-14T10:08:12.628Z"
     },
     {
       "id": "426eb76f-a834-4540-aed9-67c6ca6c8491",
@@ -3388,54 +3556,6 @@
       "updated_at": "2026-11-13T06:15:46.065Z"
     },
     {
-      "id": "3b024b15-3f53-40ac-9212-5dadcf962ad3",
-      "slug": "tsntsnt-achsvn-4000-ml-dgm-tayr-id849-39f6r0",
-      "name": "צנצנת אחסון 4000 מ\"ל\nדגם תאיר ID849",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 39.92,
-      "base_price": 49.9,
-      "sale_price": 39.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1790843900676-mqb9c.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/tsntsnt-achsvn-4000-ml-dgm-tayr-id849-39f6r0",
-      "categories": [
-        "צנצנות זכוכית"
-      ],
-      "updated_at": "2026-11-13T06:15:46.071Z"
-    },
-    {
-      "id": "3784012f-760e-45c5-885b-dcf134fa9e87",
-      "slug": "tsntsnt-achsvn-3000-ml-dgm-tayr-id848-2w1dw3",
-      "name": "צנצנת אחסון 3000 מ\"ל\nדגם תאיר ID848",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 31.92,
-      "base_price": 39.9,
-      "sale_price": 31.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1790843890016-rydinb.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/tsntsnt-achsvn-3000-ml-dgm-tayr-id848-2w1dw3",
-      "categories": [
-        "צנצנות זכוכית"
-      ],
-      "updated_at": "2026-11-13T06:15:46.147Z"
-    },
-    {
       "id": "5b98d8fb-c158-4762-8e3d-154150e0438c",
       "slug": "tsntsnt-achsvn-1000-ml-dgm-tayr-id846-kleb19",
       "name": "צנצנת אחסון 1000 מ\"ל\nדגם תאיר ID846",
@@ -3458,30 +3578,6 @@
         "צנצנות זכוכית"
       ],
       "updated_at": "2026-11-13T06:15:46.147Z"
-    },
-    {
-      "id": "ef579c69-2d68-421c-85a0-680c123fb3e3",
-      "slug": "tsntsnt-achsvn-2000-ml-dgm-tayr-id847-yykyn4",
-      "name": "צנצנת אחסון 2000 מ\"ל\nדגם תאיר ID847",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 23.92,
-      "base_price": 29.9,
-      "sale_price": 23.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1790843879398-4fp5a8.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/tsntsnt-achsvn-2000-ml-dgm-tayr-id847-yykyn4",
-      "categories": [
-        "צנצנות זכוכית"
-      ],
-      "updated_at": "2026-11-13T06:15:46.152Z"
     },
     {
       "id": "42e826ce-d99a-4574-b79b-721824bf855f",
@@ -5015,30 +5111,6 @@
       "updated_at": "2026-11-13T06:15:57.382Z"
     },
     {
-      "id": "c5a7ec4a-85d9-4337-89f0-ca0a5f938f68",
-      "slug": "pch-ambtyh-5-lytrdgm-bino-tsba-mvkh-id982-44zaw7",
-      "name": "פח אמבטיה 5 ליטרדגם BINO\nצבע מוקה ID982",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 31.92,
-      "base_price": 39.9,
-      "sale_price": 31.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1790844544226-7ps1s.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/pch-ambtyh-5-lytrdgm-bino-tsba-mvkh-id982-44zaw7",
-      "categories": [
-        "פחי שירותים"
-      ],
-      "updated_at": "2026-11-13T06:15:57.456Z"
-    },
-    {
       "id": "e57fe102-8aad-46b6-8a7d-ea49bff3b0ac",
       "slug": "st-skvm-24-chlkym-collection-noir-tsba-lbn-id1155-nlao20",
       "name": "סט סכום 24 חלקים COLLECTION NOIR?\nצבע לבן ID1155",
@@ -5907,50 +5979,6 @@
       "updated_at": "2026-11-13T06:16:03.483Z"
     },
     {
-      "id": "57b83658-a1df-45d5-b9f2-d4771a4cda2f",
-      "slug": "arvn-nalyym-10-kvmvt-tsba-shchvr-id422-580527",
-      "name": "ארון נעליים 10 קומות צבע שחור\nID422",
-      "name_translations": {},
-      "description": "",
-      "short_description": "ארון נעליים מעוצב ופרקטי בעל 10 קומות, עם מקום לעד 20 זוגות נעליים. פתרון אחסון חכם וחסכוני במקום, השומר על הנעליים מסודרות ונגישות ומעניק לחלל מראה נקי ומאורגן.",
-      "sku": null,
-      "brand": null,
-      "price": 103.92,
-      "base_price": 129.9,
-      "sale_price": 103.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787558771791-6w23l9.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/arvn-nalyym-10-kvmvt-tsba-shchvr-id422-580527",
-      "categories": [],
-      "updated_at": "2026-11-13T06:16:03.164Z"
-    },
-    {
-      "id": "87d35e34-63b4-4185-86b3-1fee9502e227",
-      "slug": "arvn-nalyym-10-kvmvt-tsba-lbn-id423-ddnov9",
-      "name": "ארון נעליים 10 קומות צבע לבן\nID423",
-      "name_translations": {},
-      "description": "",
-      "short_description": "ארון נעליים מעוצב ופרקטי בעל 10 קומות, עם מקום לעד 20 זוגות נעליים. פתרון אחסון חכם וחסכוני במקום, השומר על הנעליים מסודרות ונגישות ומעניק לחלל מראה נקי ומאורגן.",
-      "sku": null,
-      "brand": null,
-      "price": 103.92,
-      "base_price": 129.9,
-      "sale_price": 103.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787558904625-in7zeb.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/arvn-nalyym-10-kvmvt-tsba-lbn-id423-ddnov9",
-      "categories": [],
-      "updated_at": "2026-11-13T06:16:03.174Z"
-    },
-    {
       "id": "f324fdff-c905-4411-a1f6-df95d4d8fff8",
       "slug": "argvnyt-akrylyt-mksh-vrsht-dgm-lenny-id1149-vzi8lx",
       "name": "ארגונית אקרילית + מכסה ורשת דגם \"LENNY\"\nID1149",
@@ -6633,54 +6661,6 @@
       "updated_at": "2026-11-13T06:16:10.321Z"
     },
     {
-      "id": "21f0bd5d-2582-4263-9fc2-6e9f1b41aab7",
-      "slug": "syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-svtaz-id1126-ar3cec",
-      "name": "סיר יציקת אלומיניום שחור MADERA\n28 ס\"מ סוטאז' ID1126\n",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סדרת סירי MADERA – סירי יציקת אלומיניום איכותיים בציפוי NON-STICK, לבישול נוח ופיזור חום אחיד. עיצוב אלגנטי ומרשים המשלב איכות, פרקטיות וסטייל במטבח.",
-      "sku": null,
-      "brand": null,
-      "price": 50.32,
-      "base_price": 62.9,
-      "sale_price": 50.32,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787558974671-o3ivv.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-svtaz-id1126-ar3cec",
-      "categories": [
-        "סירים ומחבתות"
-      ],
-      "updated_at": "2026-11-13T06:16:10.307Z"
-    },
-    {
-      "id": "2b87b1b9-9ec9-4733-a84f-9bb3f7f79d14",
-      "slug": "syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-id1124-5pnilt",
-      "name": "סיר יציקת אלומיניום שחור MADERA\n28 ס\"מ ID1124\n",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סדרת סירי MADERA – סירי יציקת אלומיניום איכותיים בציפוי NON-STICK, לבישול נוח ופיזור חום אחיד. עיצוב אלגנטי ומרשים המשלב איכות, פרקטיות וסטייל במטבח.",
-      "sku": null,
-      "brand": null,
-      "price": 50.32,
-      "base_price": 62.9,
-      "sale_price": 50.32,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787558991341-xmdzm.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-id1124-5pnilt",
-      "categories": [
-        "סירים ומחבתות"
-      ],
-      "updated_at": "2026-11-13T06:16:11.787Z"
-    },
-    {
       "id": "d5771162-4364-40ce-8e42-3935add0a69f",
       "slug": "syr-ytsykt-alvmynyvm-shchvr-madera-20-sm-id1122-jxdbrf",
       "name": "סיר יציקת אלומיניום שחור MADERA\n20 ס\"מ ID1122\n",
@@ -6703,30 +6683,6 @@
         "סירים ומחבתות"
       ],
       "updated_at": "2026-11-13T06:16:11.788Z"
-    },
-    {
-      "id": "9310fd06-2b03-498f-bb59-6f8bb81ceb05",
-      "slug": "syr-ytsykt-alvmynyvm-mvkh-madera-28-sm-id1119-nlc68x",
-      "name": "סיר יציקת אלומיניום מוקה MADERA\n28 ס\"מ ID1119\n",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סדרת סירי MADERA – סירי יציקת אלומיניום איכותיים בציפוי NON-STICK, לבישול נוח ופיזור חום אחיד. עיצוב אלגנטי ומרשים המשלב איכות, פרקטיות וסטייל במטבח.",
-      "sku": null,
-      "brand": null,
-      "price": 50.32,
-      "base_price": 62.9,
-      "sale_price": 50.32,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787559016513-2neibq.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-mvkh-madera-28-sm-id1119-nlc68x",
-      "categories": [
-        "סירים ומחבתות"
-      ],
-      "updated_at": "2026-11-13T06:16:11.787Z"
     },
     {
       "id": "6f51497a-8bbe-4a8c-8d12-d65d4640c341",
@@ -7503,56 +7459,6 @@
       "updated_at": "2026-11-13T06:16:16.622Z"
     },
     {
-      "id": "f9a153bc-c2ac-44e5-9b4f-de1f2bdc751f",
-      "slug": "st-pch-mbrsht-dgm-lucento-tsba-mvkh-id1084-z2ysiu",
-      "name": "סט פח + מברשת דגם LUCENTO\nצבע מוקה ID1084",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סט פח ומברשת אסלה יוקרתי לאמבטיה, בעיצוב מודרני ואלגנטי המעניק לחלל מראה נקי ומוקפד. שילוב מושלם של פרקטיות, איכות וסטייל.",
-      "sku": null,
-      "brand": null,
-      "price": 79.92,
-      "base_price": 99.9,
-      "sale_price": 79.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787560016606-396ccn.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-pch-mbrsht-dgm-lucento-tsba-mvkh-id1084-z2ysiu",
-      "categories": [
-        "פחי שירותים",
-        "פחי אמבטיה"
-      ],
-      "updated_at": "2026-11-13T06:16:16.667Z"
-    },
-    {
-      "id": "6deb3487-9ba2-4c63-900e-f82e92246491",
-      "slug": "st-pch-mbrsht-dgm-lucento-tsba-shmnt-id1085-vnwt9a",
-      "name": "סט פח + מברשת דגם LUCENTO\nצבע שמנת ID1085",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סט פח ומברשת אסלה יוקרתי לאמבטיה, בעיצוב מודרני ואלגנטי המעניק לחלל מראה נקי ומוקפד. שילוב מושלם של פרקטיות, איכות וסטייל.",
-      "sku": null,
-      "brand": null,
-      "price": 79.92,
-      "base_price": 99.9,
-      "sale_price": 79.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1787898821779-ujnsk.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/st-pch-mbrsht-dgm-lucento-tsba-shmnt-id1085-vnwt9a",
-      "categories": [
-        "פחי שירותים",
-        "פחי אמבטיה"
-      ],
-      "updated_at": "2026-11-13T06:16:16.707Z"
-    },
-    {
       "id": "4e86935d-ee3a-4c8e-9610-28be162cfb72",
       "slug": "st-pch-mbrsht-dgm-lucento-tsba-nyrvsth-id1086-c5ivaq",
       "name": "סט פח + מברשת דגם LUCENTO\nצבע נירוסטה ID1086",
@@ -7912,31 +7818,6 @@
         "מוצרי אקריל"
       ],
       "updated_at": "2026-11-13T06:16:19.694Z"
-    },
-    {
-      "id": "5b0028be-8cf6-43b9-b4cb-4acb4467825f",
-      "slug": "marz-3-kvlby-mtkt-am-klyps-id1064-a16u1l",
-      "name": "מארז 3 קולבי מתכת עם קליפס\nID1064",
-      "name_translations": {},
-      "description": "",
-      "short_description": null,
-      "sku": null,
-      "brand": null,
-      "price": 9.52,
-      "base_price": 11.9,
-      "sale_price": 9.52,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1786526217171-dqsjys.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/marz-3-kvlby-mtkt-am-klyps-id1064-a16u1l",
-      "categories": [
-        "כללי",
-        "כלי בית"
-      ],
-      "updated_at": "2026-11-13T06:16:21.241Z"
     },
     {
       "id": "865785a4-863d-4e1e-8065-cc035c8446e1",
@@ -8755,30 +8636,6 @@
       "updated_at": "2026-11-13T06:16:25.853Z"
     },
     {
-      "id": "66b64348-70e1-4954-9af2-f5dba6963c17",
-      "slug": "mamd-tslchvt-mksym-id1023-6d7lb0",
-      "name": "מעמד צלחות / מכסים\nID1023",
-      "name_translations": {},
-      "description": "",
-      "short_description": "סדרת כלי המטבח של אידיאלי לבית – מגוון כלי מטבח איכותיים, שימושיים ומעוצבים לשימוש יומיומי. שילוב מושלם של נוחות, עמידות ועיצוב מודרני שישדרג כל מטבח.",
-      "sku": null,
-      "brand": null,
-      "price": 19.92,
-      "base_price": 24.9,
-      "sale_price": 19.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1786526565079-71kbun.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/mamd-tslchvt-mksym-id1023-6d7lb0",
-      "categories": [
-        "כלי בית"
-      ],
-      "updated_at": "2026-11-13T06:16:25.844Z"
-    },
-    {
       "id": "6f4f5fcf-5994-40c4-a3ce-ff3f34583153",
       "slug": "mamd-rb-shymvshy-id1024-6p9xsk",
       "name": "מעמד רב שימושי\nID1024",
@@ -9112,7 +8969,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.833Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "3f030d8c-087a-42cf-98a1-d4798fa14898",
@@ -9136,7 +8993,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.757Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "1636cd42-7ee0-4a82-af0e-b4759e7d494f",
@@ -9160,7 +9017,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.767Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "78cec1cd-5117-4bd1-b549-1200b6a310ca",
@@ -9184,7 +9041,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.752Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "2df6032f-771b-4d39-957e-e2129a9180f1",
@@ -9208,7 +9065,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.834Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "56b073f8-0e9b-447f-8e17-3c26283ea4a9",
@@ -9232,7 +9089,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.835Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "bfe06efc-6f36-46e8-b128-cea9284f43bf",
@@ -9256,7 +9113,7 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.834Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "771483b8-4208-44a3-ac84-075229129082",
@@ -9280,7 +9137,31 @@
       "categories": [
         "מייבשי כלים"
       ],
-      "updated_at": "2026-11-13T06:16:28.835Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
+    },
+    {
+      "id": "a073b227-ab5f-4158-89ef-d3bca6d47b01",
+      "slug": "myybsh-klym-2-kvmvt-dgm-sapir-tsba-lbn-id1012-3x6cnx",
+      "name": "מייבש כלים 2 קומות דגם SAPIR \nצבע לבן ID1012",
+      "name_translations": {},
+      "description": "",
+      "short_description": "מייבש כלים איכותי ומעוצב למטבח, עשוי מחומרים עמידים בפני חלודה לשימוש יומיומי לאורך זמן. בעל מראה נקי ומודרני, משתלב בצורה מושלמת על השיש ומאפשר ייבוש נוח ומסודר של כלים, צלחות וסכו\"ם.",
+      "sku": null,
+      "brand": null,
+      "price": 103.92,
+      "base_price": 129.9,
+      "sale_price": 103.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1786524995341-1b17b.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/myybsh-klym-2-kvmvt-dgm-sapir-tsba-lbn-id1012-3x6cnx",
+      "categories": [
+        "מייבשי כלים"
+      ],
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "cc606a2d-a9ef-4454-8fc7-236d134abb2a",
@@ -9304,7 +9185,7 @@
       "categories": [
         "כללי"
       ],
-      "updated_at": "2026-11-13T06:16:28.951Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "abcf1199-1851-4a6f-999f-bd2e6a5379dc",
@@ -9559,6 +9440,54 @@
       "updated_at": "2026-11-13T06:16:30.663Z"
     },
     {
+      "id": "9c563be4-9132-45fe-83a0-306d856a97d5",
+      "slug": "marz-5-ychydvt-kvlby-akryl-id663-b0g70h",
+      "name": "מארז 5 יחידות קולבי אקריל\nID663",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 11.92,
+      "base_price": 14.9,
+      "sale_price": 11.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1785302888254-e1w8jf.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-5-ychydvt-kvlby-akryl-id663-b0g70h",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
+      "id": "7a89e1ed-39f7-4888-81be-f877ead0f0b8",
+      "slug": "marz-10-kvlby-plstyk-shchvr-id923-4lqvp9",
+      "name": "מארז 10 קולבי פלסטיק שחור\nID923",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1785302956509-g8dznk.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-kvlby-plstyk-shchvr-id923-4lqvp9",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
       "id": "210a5efe-e0f0-4a42-a24b-42930751296e",
       "slug": "kvs-lmbrsht-shynyym-dgm-velin-tsba-lbn-id645-a0rer1",
       "name": "כוס למברשת שיניים  דגם VELIN\n צבע לבן ID645",
@@ -9584,6 +9513,30 @@
       "updated_at": "2026-11-13T06:16:33.020Z"
     },
     {
+      "id": "6046a897-af4d-48ea-812f-f535e36dbdaa",
+      "slug": "marz-10-kvlby-plstyk-lbn-id664-1l9gmp",
+      "name": "מארז 10 קולבי פלסטיק לבן\nID664",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1785302905661-wyea1p.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-kvlby-plstyk-lbn-id664-1l9gmp",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
       "id": "cf76bd84-153c-4e27-99a2-0c4e3e31e0d6",
       "slug": "kart-nyrvsth-28-sm-dgm-premium-gold-bowls-id931-9qc588",
       "name": "קערת נירוסטה 28 ס\"מ דגם Premium Gold Bowls \nID931",
@@ -9605,7 +9558,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:33.016Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "3f919701-f5bb-4b16-99b6-6b6a3e4172c2",
@@ -9629,7 +9582,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:33.019Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "4ffbea30-8437-4f93-8ad2-23129e1d319a",
@@ -9653,7 +9606,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:33.028Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "c85e34d5-4a72-4adc-a048-154615aa0a1d",
@@ -9677,7 +9630,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:33.026Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "c3acf186-3b39-44eb-80c7-26efc36a0fd2",
@@ -9701,7 +9654,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:33.128Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "8a742a4b-ae36-475d-93bc-ca4ee51b3321",
@@ -9750,7 +9703,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:34.538Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "48f915d4-8021-407a-8034-f7a58b869030",
@@ -9774,7 +9727,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:34.535Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "c63ca975-a76d-4d1a-90f2-56bd8ffd02da",
@@ -9798,7 +9751,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:34.542Z"
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "8cb78ea2-f021-41c4-a1d6-a4379e14e89e",
@@ -11702,7 +11655,7 @@
         "דיספנסרים",
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:48.422Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "12840ece-be5d-401f-87e0-ba12342a06bb",
@@ -11729,7 +11682,7 @@
         "דיספנסרים",
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:48.378Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "69e63a0f-f19f-4efe-b50b-019c7c029cea",
@@ -11756,7 +11709,7 @@
         "דיספנסרים",
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:16:50.835Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "0179d155-06be-47c5-9126-c9900ae55768",
@@ -11892,6 +11845,30 @@
         "פחי שירותים"
       ],
       "updated_at": "2026-11-30T07:10:03.509Z"
+    },
+    {
+      "id": "cacded33-9b97-48cf-bf35-ee83b068d68e",
+      "slug": "marz-10-kvlby-ktyph-krm-s63kvj",
+      "name": "מארז 10 קולבי קטיפה קרם",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1784099271543-ubkpnn.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-kvlby-ktyph-krm-s63kvj",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
     },
     {
       "id": "6b2f6ffa-b102-46d6-80c1-23ea3d75c737",
@@ -12213,6 +12190,30 @@
       "updated_at": "2026-11-13T06:16:52.952Z"
     },
     {
+      "id": "63755e16-fcaf-4ea6-afee-0c117f9d535a",
+      "slug": "argvnyt-mgyrh-4-kvmvt-dgm-shon-gxlo5d",
+      "name": "ארגונית מגירה 4 קומות  דגם SHON",
+      "name_translations": {},
+      "description": "",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 27.92,
+      "base_price": 34.9,
+      "sale_price": 27.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1782458820244-5bif0h.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/argvnyt-mgyrh-4-kvmvt-dgm-shon-gxlo5d",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:36:47.296Z"
+    },
+    {
       "id": "14af5322-4730-4c8d-9e5a-76056e844806",
       "slug": "dly-shtyph-akryl-13-lytr-9oogk6",
       "name": "דלי שטיפה אקריל 13 ליטר",
@@ -12234,7 +12235,7 @@
       "categories": [
         "מוצרי אקריל"
       ],
-      "updated_at": "2026-11-13T06:16:54.498Z"
+      "updated_at": "2026-12-20T08:36:47.296Z"
     },
     {
       "id": "51b04499-5d6a-4ece-bac1-603f041c7079",
@@ -12282,7 +12283,7 @@
       "categories": [
         "מוצרי אקריל"
       ],
-      "updated_at": "2026-11-13T06:16:54.581Z"
+      "updated_at": "2026-12-20T08:36:47.296Z"
     },
     {
       "id": "9f4ef581-e426-4f83-be24-63f6fc0a4cb0",
@@ -17269,7 +17270,7 @@
       "categories": [
         "כללי"
       ],
-      "updated_at": "2026-11-13T06:17:38.113Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "e6f4972a-d581-4179-84ad-9db68825d987",
@@ -17317,7 +17318,7 @@
       "categories": [
         "כלי בית"
       ],
-      "updated_at": "2026-11-13T06:17:38.203Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "522a2812-0f22-46c1-b048-225c24444d2a",
@@ -17344,6 +17345,30 @@
       "updated_at": "2026-11-13T06:17:38.111Z"
     },
     {
+      "id": "ae1e73e6-3384-40bc-a082-ebeac542c2e6",
+      "slug": "marz-10-kvlby-ktyph-shchvr-603wku",
+      "name": "מארז 10 קולבי קטיפה שחור",
+      "name_translations": {},
+      "description": "<p>כללי</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837707875-p9sri.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-kvlby-ktyph-shchvr-603wku",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
       "id": "aaa6d66a-8f2c-4533-a5dc-41d122f256ed",
       "slug": "mshtch-chytvk-nyrvsth-28x39-sm-420jr0",
       "name": "משטח חיתוך נירוסטה 28X39 ס\"מ ",
@@ -17366,6 +17391,54 @@
         "כלי בית"
       ],
       "updated_at": "2026-11-13T06:17:38.202Z"
+    },
+    {
+      "id": "b13215b7-3e6c-4451-8fb4-2795409f08bd",
+      "slug": "marz-10-ychydvt-kvlby-plstyk-c13xxr",
+      "name": "מארז 10 יחידות קולבי פלסטיק\r\n ",
+      "name_translations": {},
+      "description": "<p>כללי</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 11.92,
+      "base_price": 14.9,
+      "sale_price": 11.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837707856-26sirk.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-ychydvt-kvlby-plstyk-c13xxr",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
+      "id": "c89e1921-f104-4c08-916d-6e0ae6976647",
+      "slug": "marz-5-ychydvt-kvlby-akryl-xwerhi",
+      "name": "מארז 5 יחידות קולבי אקריל",
+      "name_translations": {},
+      "description": "כללי",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 11.92,
+      "base_price": 14.9,
+      "sale_price": 11.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837707814-p0485c.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-5-ychydvt-kvlby-akryl-xwerhi",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
     },
     {
       "id": "85837a33-f718-4a8b-9368-77e720aa5012",
@@ -17510,6 +17583,54 @@
         "מוצרי אקריל"
       ],
       "updated_at": "2026-11-13T06:17:39.761Z"
+    },
+    {
+      "id": "32699074-a01b-4a62-8037-4a04e8ca2cbf",
+      "slug": "ntlh-mhvdrt-akrylyt-shkvp-entcdg",
+      "name": "נטלה מהודרת אקרילית שקוף\r\n",
+      "name_translations": {},
+      "description": "<p><br></p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 39.92,
+      "base_price": 49.9,
+      "sale_price": 39.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837703673-6z37p6.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-shkvp-entcdg",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:36:47.296Z"
+    },
+    {
+      "id": "aae28fdb-e9a4-4271-b1a9-796365292e3e",
+      "slug": "ntlh-mhvdrt-akrylyt-shkvpnytsvtsvt-zhb-jnyvj0",
+      "name": "נטלה מהודרת אקרילית שקוף+ניצוצות זהב\r\n",
+      "name_translations": {},
+      "description": "<p><br></p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 39.92,
+      "base_price": 49.9,
+      "sale_price": 39.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837703631-eiw1c5.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-shkvpnytsvtsvt-zhb-jnyvj0",
+      "categories": [
+        "מוצרי אקריל"
+      ],
+      "updated_at": "2026-12-20T08:36:47.296Z"
     },
     {
       "id": "5b6ec480-e9f6-4ba9-a4d3-d7dcf2186949",
@@ -18196,6 +18317,150 @@
       "updated_at": "2026-11-13T06:17:47.594Z"
     },
     {
+      "id": "8dfdf58a-a782-4b64-99d1-a15005a4d7e2",
+      "slug": "kart-nyrvsth-16-sm-dgm-bowlix-3gljk9",
+      "name": "קערת נירוסטה 16 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "<p>כלי בית</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 9.52,
+      "base_price": 11.9,
+      "sale_price": 9.52,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1781514069556-r04h1.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-16-sm-dgm-bowlix-3gljk9",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "aac775e3-c24c-4109-8e88-e090c1a84075",
+      "slug": "kart-nyrvsth-14-sm-dgm-bowlix-3aai2s",
+      "name": "קערת נירוסטה 14 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "<p>כלי בית</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 7.92,
+      "base_price": 9.9,
+      "sale_price": 7.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1781514046745-hczsst.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-14-sm-dgm-bowlix-3aai2s",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "0eb7e95b-f54b-4a04-a44b-01bc1dda70b2",
+      "slug": "kart-nyrvsth-20-sm-dgm-bowlix-td31xq",
+      "name": "קערת נירוסטה 20 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "<p>כלי בית</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 12.72,
+      "base_price": 15.9,
+      "sale_price": 12.72,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837684780-bbebc9.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-20-sm-dgm-bowlix-td31xq",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "070caff9-4fff-4d93-bc13-a87b80c20cf4",
+      "slug": "kart-nyrvsth-18-sm-dgm-bowlix-7ukv2k",
+      "name": "קערת נירוסטה 18 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "<p>כלי בית</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 11.12,
+      "base_price": 13.9,
+      "sale_price": 11.12,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1781514099387-ihyykd.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-18-sm-dgm-bowlix-7ukv2k",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "7266e326-1dbf-449a-93e4-9c151222bf77",
+      "slug": "kart-nyrvsth-22-sm-dgm-bowlix-jdqwiv",
+      "name": "קערת נירוסטה 22 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "כלי בית",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 14.32,
+      "base_price": 17.9,
+      "sale_price": 14.32,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837684780-bbebc9.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-22-sm-dgm-bowlix-jdqwiv",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "3115fdda-0b9b-4599-9e9e-a803741974fa",
+      "slug": "kart-nyrvsth-24-sm-dgm-bowlix-09xqyx",
+      "name": "קערת נירוסטה 24 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "כלי בית",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837684191-20mzc.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-24-sm-dgm-bowlix-09xqyx",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
       "id": "194b224b-10bd-4192-8825-2fad4fb546fd",
       "slug": "msnnt-nyrvsth-lchlyth-th-pzogqf",
       "name": "מסננת נירוסטה לחליטה תה\r\n",
@@ -18218,6 +18483,54 @@
         "כלי בית"
       ],
       "updated_at": "2026-11-13T06:17:49.063Z"
+    },
+    {
+      "id": "41538032-438d-4663-9516-3f022e02a800",
+      "slug": "kart-nyrvsth-28-sm-dgm-bowlix-f1gjii",
+      "name": "קערת נירוסטה 28 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "כלי בית",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 23.92,
+      "base_price": 29.9,
+      "sale_price": 23.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837683732-ymsfq.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-28-sm-dgm-bowlix-f1gjii",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
+    },
+    {
+      "id": "e3650e42-7e1f-4948-80c5-7222ab2be11a",
+      "slug": "kart-nyrvsth-26-sm-dgm-bowlix-jqqwad",
+      "name": "קערת נירוסטה 26 ס\"מ דגם BOWLIX\r\n",
+      "name_translations": {},
+      "description": "כלי בית",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 19.92,
+      "base_price": 24.9,
+      "sale_price": 19.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837684190-jnng2n.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/kart-nyrvsth-26-sm-dgm-bowlix-jqqwad",
+      "categories": [
+        "כלי בית"
+      ],
+      "updated_at": "2026-12-14T07:37:26.906Z"
     },
     {
       "id": "7aae2338-3d80-4f7a-a60c-72e289025a18",
@@ -18724,6 +19037,30 @@
       "updated_at": "2026-11-13T06:17:54.800Z"
     },
     {
+      "id": "e448e185-66e0-494c-b23d-7efbe52aa1b7",
+      "slug": "marz-10-ychydvt-kvlby-ktyph-tsba-krm-2c2wux",
+      "name": "מארז 10 יחידות  קולבי קטיפה צבע קרם\r\n\r\n ",
+      "name_translations": {},
+      "description": "<p>כללי</p>",
+      "short_description": null,
+      "sku": "7.29012E+12",
+      "brand": null,
+      "price": 15.92,
+      "base_price": 19.9,
+      "sale_price": 15.92,
+      "currency": "ILS",
+      "images": [
+        "https://streetstock.co.il/assets/product-1780837669688-orcmbf.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://streetstock.co.il/product/marz-10-ychydvt-kvlby-ktyph-tsba-krm-2c2wux",
+      "categories": [
+        "כללי"
+      ],
+      "updated_at": "2026-12-14T07:38:21.356Z"
+    },
+    {
       "id": "5665814b-c9b1-4e06-b4ed-f9242ee7448f",
       "slug": "aglt-shvk-alvmynyvm-dgm-ohio-lxwo07",
       "name": "עגלת שוק אלומיניום דגם OHIO\r\n",
@@ -18842,7 +19179,7 @@
       "categories": [
         "מוצרי אמבט"
       ],
-      "updated_at": "2026-11-13T06:17:58.318Z"
+      "updated_at": "2026-12-14T07:40:34.838Z"
     },
     {
       "id": "1ab1189c-64f1-42d9-a373-e7cc852e0c45",
@@ -19088,31 +19425,6 @@
         "פחי אמבטיה"
       ],
       "updated_at": "2026-11-13T06:17:59.898Z"
-    },
-    {
-      "id": "51f439e8-7395-46b7-aafc-5c97a6d6db22",
-      "slug": "pch-ambtyh-5-lytr-tsba-lbn-dgm-bino-5a66ph",
-      "name": "פח אמבטיה 5 ליטר צבע לבן דגם BINO\r\n ",
-      "name_translations": {},
-      "description": "<p><br></p>",
-      "short_description": null,
-      "sku": "7.29012E+12",
-      "brand": null,
-      "price": 31.92,
-      "base_price": 39.9,
-      "sale_price": 31.92,
-      "currency": "ILS",
-      "images": [
-        "https://streetstock.co.il/assets/product-1781514539964-ovt6ax.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://streetstock.co.il/product/pch-ambtyh-5-lytr-tsba-lbn-dgm-bino-5a66ph",
-      "categories": [
-        "פחי שירותים",
-        "פחי אמבטיה"
-      ],
-      "updated_at": "2026-11-13T06:17:59.986Z"
     },
     {
       "id": "72553c12-af23-46b8-82bc-32b38ab1957e",

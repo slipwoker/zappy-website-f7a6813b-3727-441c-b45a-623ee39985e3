@@ -2,87 +2,129 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://streetstock.co.il</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/about</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/contact-us</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/products</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/cart</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/checkout</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/login</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/account</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/order-success</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/:slug</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/category/:slug</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/privacy</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/terms</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/accessibility</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-3-kvpsavt-nalyym-akryl-id785-6rilv2</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/ntlh-mhvdrt-akryl-tsba-nytsvtsvt-ksp-id1244-hwwdhy</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/ntlh-mhvdrt-akryl-tsba-lbn-id1243-qk3ue6</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-tsba-shchvr-id771-f9xc8k</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/st-10-kvpsavt-nalyym-shkvpvt-id1245-d1vfep</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/dly-shtyph-akryl-10-lytr-id1242-2fhyiv</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-10-kvlby-ktyph-lyldym-tsba-shchvr-mclq40</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/st-mtsaym-kvtnh-prkl-dgm-mrysh-homestyle-edupr3</loc>
@@ -127,62 +169,62 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/markt-chvrp-baly-chvm-wm83ls</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://streetstock.co.il/product/st-mtsaym-plnl-baly-chvm-ph361a</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/markt-chvrp-baly-shchvr-km4er0</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://streetstock.co.il/product/st-mtsaym-plnl-baly-shchvr-bn4r3j</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/markt-chvrp-shlg-shmnt-kaqsgs</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/markt-chvrp-shlg-apvr-zle1jk</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/markt-chvrp-baly-apvr-vj3huu</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://streetstock.co.il/product/st-mtsaym-plnl-baly-apvr-npb35e</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/markt-chvrp-baly-lbn-4k8kee</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://streetstock.co.il/product/st-mtsaym-plnl-baly-lbn-q2plsy</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/markt-chvrp-shlg-mvkh-th4941</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/markt-chvrp-shlg-lbn-3alyh3</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/markt-chvrp-baly-shmnt-ucps3g</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://streetstock.co.il/product/st-mtsaym-plnl-baly-shmnt-q82zro</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/markt-chvrp-baly-mvkh-kzcdvc</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -919,25 +961,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/tsntsnt-achsvn-4000-ml-dgm-tayr-id849-39f6r0</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/tsntsnt-achsvn-3000-ml-dgm-tayr-id848-2w1dw3</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/tsntsnt-achsvn-1000-ml-dgm-tayr-id846-kleb19</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/tsntsnt-achsvn-2000-ml-dgm-tayr-id847-yykyn4</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1321,12 +1345,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/pch-ambtyh-5-lytrdgm-bino-tsba-mvkh-id982-44zaw7</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/st-skvm-24-chlkym-collection-noir-tsba-lbn-id1155-nlao20</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -1543,18 +1561,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/arvn-nalyym-10-kvmvt-tsba-shchvr-id422-580527</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/arvn-nalyym-10-kvmvt-tsba-lbn-id423-ddnov9</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/argvnyt-akrylyt-mksh-vrsht-dgm-lenny-id1149-vzi8lx</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -1723,25 +1729,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-svtaz-id1126-ar3cec</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-shchvr-madera-28-sm-id1124-5pnilt</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-shchvr-madera-20-sm-id1122-jxdbrf</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/syr-ytsykt-alvmynyvm-mvkh-madera-28-sm-id1119-nlc68x</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1939,18 +1927,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/st-pch-mbrsht-dgm-lucento-tsba-mvkh-id1084-z2ysiu</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/st-pch-mbrsht-dgm-lucento-tsba-shmnt-id1085-vnwt9a</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/st-pch-mbrsht-dgm-lucento-tsba-nyrvsth-id1086-c5ivaq</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -2036,12 +2012,6 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/argvnyt-achsvn-akrylyt-mchvlkt-akryl-mksh-dgm-id1168-kesem-8u6isp</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/marz-3-kvlby-mtkt-am-klyps-id1064-a16u1l</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2251,12 +2221,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://streetstock.co.il/product/mamd-tslchvt-mksym-id1023-6d7lb0</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://streetstock.co.il/product/mamd-rb-shymvshy-id1024-6p9xsk</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -2336,55 +2300,61 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-dgm-bella-tsba-lbn-id1008-gc1bxa</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-dgm-bella-tsba-mvkh-id1007-46e3fh</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-2-kvmvt-dgm-sapir-tsba-mvkh-id1011-jacymk</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-dgm-bella-tsba-shchvr-id1006-1sanl1</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-adi-shchvr-id557-j7upff</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-2-kvmvt-dgm-sapir-tsba-shchvr-id1010-qk8c1l</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-adi-lbn-id556-bm5koo</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/myybsh-klym-dgm-adi-tsba-mvkh-id1009-4yyrjb</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/myybsh-klym-2-kvmvt-dgm-sapir-tsba-lbn-id1012-3x6cnx</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/almvgyt-skvtsh-brzl-mtsvph-id659-qi9oc7</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2449,38 +2419,56 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/marz-5-ychydvt-kvlby-akryl-id663-b0g70h</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-10-kvlby-plstyk-shchvr-id923-4lqvp9</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/kvs-lmbrsht-shynyym-dgm-velin-tsba-lbn-id645-a0rer1</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/marz-10-kvlby-plstyk-lbn-id664-1l9gmp</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-28-sm-dgm-premium-gold-bowls-id931-9qc588</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-24-sm-dgm-premium-gold-bowls-id929-jpq47q</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-26-sm-dgm-premium-gold-bowls-id930-xdslcl</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-22-sm-dgm-premium-gold-bowls-id928-ru7v43</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-20-sm-dgm-premium-gold-bowls-id927-jlv1bz</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2492,19 +2480,19 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-18-sm-dgm-premium-gold-bowls-id926-wrsklh</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-16-sm-dgm-premium-gold-bowls-id925-3lkq4b</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/kart-nyrvsth-14-sm-dgm-premium-gold-bowls-id924-tb706i</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2960,19 +2948,19 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/dyspnsr-lsbvn-mamd-lskvts-tsba-bz-dgm-aromelle-id855-3grctn</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/dyspnsr-lsbvn-mamd-lskvts-tsba-shchvr-dgm-aromelle-id855-yzjzn0</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://streetstock.co.il/product/dyspnsr-lsbvn-mamd-lskvts-tsba-lbn-dgm-aromelle-id854-jf0rgm</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3003,6 +2991,12 @@
   <url>
     <loc>https://streetstock.co.il/product/st-pch-mbrsht-aslh-dgm-lunaria-tsba-nyrvsth-djcls5</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-10-kvlby-ktyph-krm-s63kvj</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3085,8 +3079,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/argvnyt-mgyrh-4-kvmvt-dgm-shon-gxlo5d</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/dly-shtyph-akryl-13-lytr-9oogk6</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3098,7 +3098,7 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/mgb-shysh-akryl-lfv1qb</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4352,7 +4352,7 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/almvgyt-skvtsh-brzl-mtsvph-id660-43ru0e</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4364,7 +4364,7 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/msnnt-kyvr-sylykvn-ioliwr</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4375,8 +4375,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/marz-10-kvlby-ktyph-shchvr-603wku</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/mshtch-chytvk-nyrvsth-28x39-sm-420jr0</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-10-ychydvt-kvlby-plstyk-c13xxr</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/marz-5-ychydvt-kvlby-akryl-xwerhi</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4413,6 +4431,18 @@
   <url>
     <loc>https://streetstock.co.il/product/zvg-mchlky-mdpym-akryl-fhp7ih</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-shkvp-entcdg</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/ntlh-mhvdrt-akrylyt-shkvpnytsvtsvt-zhb-jnyvj0</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4585,8 +4615,56 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-16-sm-dgm-bowlix-3gljk9</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-14-sm-dgm-bowlix-3aai2s</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-20-sm-dgm-bowlix-td31xq</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-18-sm-dgm-bowlix-7ukv2k</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-22-sm-dgm-bowlix-jdqwiv</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-24-sm-dgm-bowlix-09xqyx</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/msnnt-nyrvsth-lchlyth-th-pzogqf</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-28-sm-dgm-bowlix-f1gjii</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://streetstock.co.il/product/kart-nyrvsth-26-sm-dgm-bowlix-jqqwad</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4717,6 +4795,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://streetstock.co.il/product/marz-10-ychydvt-kvlby-ktyph-tsba-krm-2c2wux</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://streetstock.co.il/product/aglt-shvk-alvmynyvm-dgm-ohio-lxwo07</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -4742,7 +4826,7 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/mamd-ntlh-2-kvmvt-dgm-hangy-lkul4i</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4802,12 +4886,6 @@
   </url>
   <url>
     <loc>https://streetstock.co.il/product/mbrsht-aslh-tsba-shchvr-dgm-bino-z6ykb6</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://streetstock.co.il/product/pch-ambtyh-5-lytr-tsba-lbn-dgm-bino-5a66ph</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
